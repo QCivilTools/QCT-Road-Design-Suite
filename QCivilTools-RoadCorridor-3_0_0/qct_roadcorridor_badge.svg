@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256">
+  <rect x="8" y="8" width="240" height="240" rx="46" ry="46"
+        fill="#1565C0" stroke="#0D4785" stroke-width="8"/>
+  <text x="128" y="128" font-family="DejaVu Sans, Liberation Sans, Arial, sans-serif"
+        font-weight="bold" font-size="88" fill="#FFFFFF"
+        text-anchor="middle" dominant-baseline="central">ALN</text>
+</svg>

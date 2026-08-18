@@ -1,0 +1,2901 @@
+<Civil3DRoadwayDesignStandards xmlns="urn:Civil3DRoadwayDesignStandards-schema" version="" language="" date="" time=""><Units><Metric linearUnit="meter" areaUnit="squareMeter" volumeUnit="cubicMeter" speedUnit="kilometersPerHour"/>
+	</Units><Alignments>
+		<MinimumRadiusTables>
+			<!-- ==================================================== -->
+			<!-- TRANSIT NZ MINIMUM RADII VALUES-->
+			<!-- ==================================================== -->
+			<MinimumRadiusTable name="TRANSIT NZ 3%">
+				<MinimumRadius speed="15" radius="13"/>
+				<MinimumRadius speed="20" radius="23"/>
+				<MinimumRadius speed="25" radius="36"/>
+				<MinimumRadius speed="30" radius="52"/>
+				<MinimumRadius speed="35" radius="71"/>
+				<MinimumRadius speed="40" radius="93"/>
+				<MinimumRadius speed="50" radius="146"/>
+				<MinimumRadius speed="60" radius="220"/>
+				<MinimumRadius speed="70" radius="314"/>
+				<MinimumRadius speed="80" radius="467"/>
+				<MinimumRadius speed="90" radius="759"/>
+				<MinimumRadius speed="100" radius="1094"/>
+				<MinimumRadius speed="110" radius="1445"/>
+				<MinimumRadius speed="120" radius="1799"/>
+				<MinimumRadius speed="130" radius="2111"/>
+				<MinimumRadius speed="140" radius="2449"/>
+			</MinimumRadiusTable>
+			<MinimumRadiusTable name="TRANSIT NZ 6%">
+				<MinimumRadius speed="15" radius="7"/>
+				<MinimumRadius speed="20" radius="12"/>
+				<MinimumRadius speed="25" radius="18"/>
+				<MinimumRadius speed="30" radius="26"/>
+				<MinimumRadius speed="35" radius="36"/>
+				<MinimumRadius speed="40" radius="47"/>
+				<MinimumRadius speed="50" radius="73"/>
+				<MinimumRadius speed="60" radius="110"/>
+				<MinimumRadius speed="70" radius="157"/>
+				<MinimumRadius speed="80" radius="233"/>
+				<MinimumRadius speed="90" radius="379"/>
+				<MinimumRadius speed="100" radius="547"/>
+				<MinimumRadius speed="110" radius="723"/>
+				<MinimumRadius speed="120" radius="900"/>
+				<MinimumRadius speed="130" radius="1056"/>
+				<MinimumRadius speed="140" radius="1224"/>
+			</MinimumRadiusTable>
+			<MinimumRadiusTable name="TRANSIT NZ 7%">
+				<MinimumRadius speed="15" radius="6"/>
+				<MinimumRadius speed="20" radius="10"/>
+				<MinimumRadius speed="25" radius="16"/>
+				<MinimumRadius speed="30" radius="22"/>
+				<MinimumRadius speed="35" radius="31"/>
+				<MinimumRadius speed="40" radius="40"/>
+				<MinimumRadius speed="50" radius="62"/>
+				<MinimumRadius speed="60" radius="94"/>
+				<MinimumRadius speed="70" radius="134"/>
+				<MinimumRadius speed="80" radius="200"/>
+				<MinimumRadius speed="90" radius="325"/>
+				<MinimumRadius speed="100" radius="469"/>
+				<MinimumRadius speed="110" radius="619"/>
+				<MinimumRadius speed="120" radius="771"/>
+				<MinimumRadius speed="130" radius="905"/>
+				<MinimumRadius speed="140" radius="1049"/>
+			</MinimumRadiusTable>
+			<MinimumRadiusTable name="TRANSIT NZ 8%">
+				<MinimumRadius speed="15" radius="5"/>
+				<MinimumRadius speed="20" radius="9"/>
+				<MinimumRadius speed="25" radius="14"/>
+				<MinimumRadius speed="30" radius="20"/>
+				<MinimumRadius speed="35" radius="27"/>
+				<MinimumRadius speed="40" radius="35"/>
+				<MinimumRadius speed="50" radius="55"/>
+				<MinimumRadius speed="60" radius="83"/>
+				<MinimumRadius speed="70" radius="118"/>
+				<MinimumRadius speed="80" radius="175"/>
+				<MinimumRadius speed="90" radius="285"/>
+				<MinimumRadius speed="100" radius="410"/>
+				<MinimumRadius speed="110" radius="542"/>
+				<MinimumRadius speed="120" radius="675"/>
+				<MinimumRadius speed="130" radius="792"/>
+				<MinimumRadius speed="140" radius="918"/>
+			</MinimumRadiusTable>
+			<MinimumRadiusTable name="TRANSIT NZ 10%">
+				<MinimumRadius speed="15" radius="4"/>
+				<MinimumRadius speed="20" radius="7"/>
+				<MinimumRadius speed="25" radius="11"/>
+				<MinimumRadius speed="30" radius="16"/>
+				<MinimumRadius speed="35" radius="21"/>
+				<MinimumRadius speed="40" radius="28"/>
+				<MinimumRadius speed="50" radius="44"/>
+				<MinimumRadius speed="60" radius="66"/>
+				<MinimumRadius speed="70" radius="94"/>
+				<MinimumRadius speed="80" radius="140"/>
+				<MinimumRadius speed="90" radius="228"/>
+				<MinimumRadius speed="100" radius="328"/>
+				<MinimumRadius speed="110" radius="434"/>
+				<MinimumRadius speed="120" radius="540"/>
+				<MinimumRadius speed="130" radius="633"/>
+				<MinimumRadius speed="140" radius="735"/>
+			</MinimumRadiusTable>
+		</MinimumRadiusTables>
+		<SuperelevationAttainmentMethods>
+		<SuperelevationAttainmentMethod name="NZ Transit - Enter % in Civil 3D Wizard"><TransitionStyleStandard><TransitionFormula type="NCtoLC" formula="{t}*{c}/{e}"/>
+					<TransitionFormula type="LCtoRC" formula="{t}*{c}/{e}"/>
+					<TransitionFormula type="LCtoFS" formula="{t}*{p}"/>
+					<TransitionFormula type="LCtoBC" formula="{t}*{p}"/>
+					<TransitionFormula type="NStoNC" formula="{t}*({s}-{c})/{e}"/>
+				</TransitionStyleStandard></SuperelevationAttainmentMethod></SuperelevationAttainmentMethods><SuperelevationTables><SuperelevationTable name="TRANSIT NZ 3%"><SuperelevationDesignSpeed speed="15"><SuperelevationRate radius="60" eRate="NC"/>
+					<SuperelevationRate radius="59" eRate="3"/>
+					<SuperelevationRate radius="13" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="20"><SuperelevationRate radius="100" eRate="NC"/>
+					<SuperelevationRate radius="99" eRate="3"/>
+					<SuperelevationRate radius="23" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="25"><SuperelevationRate radius="150" eRate="NC"/>
+					<SuperelevationRate radius="145" eRate="3"/>
+					<SuperelevationRate radius="36" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="30"><SuperelevationRate radius="200" eRate="NC"/>
+					<SuperelevationRate radius="195" eRate="3"/>
+					<SuperelevationRate radius="52" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="35"><SuperelevationRate radius="300" eRate="NC"/>
+					<SuperelevationRate radius="295" eRate="3"/>
+					<SuperelevationRate radius="71" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="40"><SuperelevationRate radius="350" eRate="NC"/>
+					<SuperelevationRate radius="345" eRate="3"/>
+					<SuperelevationRate radius="93" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="50"><SuperelevationRate radius="550" eRate="NC"/>
+					<SuperelevationRate radius="545" eRate="3"/>
+					<SuperelevationRate radius="146" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="60"><SuperelevationRate radius="800" eRate="NC"/>
+					<SuperelevationRate radius="795" eRate="3"/>
+					<SuperelevationRate radius="220" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="70"><SuperelevationRate radius="1100" eRate="NC"/>
+					<SuperelevationRate radius="1095" eRate="3"/>
+					<SuperelevationRate radius="314" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="80"><SuperelevationRate radius="1500" eRate="NC"/>
+					<SuperelevationRate radius="1495" eRate="3"/>
+					<SuperelevationRate radius="467" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="90"><SuperelevationRate radius="1900" eRate="NC"/>
+					<SuperelevationRate radius="1895" eRate="3"/>
+					<SuperelevationRate radius="759" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="100"><SuperelevationRate radius="2400" eRate="NC"/>
+					<SuperelevationRate radius="2395" eRate="3"/>
+					<SuperelevationRate radius="1094" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="110"><SuperelevationRate radius="3000" eRate="NC"/>
+					<SuperelevationRate radius="2995" eRate="33"/>
+					<SuperelevationRate radius="1445" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="120"><SuperelevationRate radius="3700" eRate="NC"/>
+					<SuperelevationRate radius="3695" eRate="3"/>
+					<SuperelevationRate radius="1799" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="130"><SuperelevationRate radius="4500" eRate="NC"/>
+					<SuperelevationRate radius="4495" eRate="3"/>
+					<SuperelevationRate radius="2111" eRate="3"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="140"><SuperelevationRate radius="5000" eRate="NC"/>
+					<SuperelevationRate radius="4995" eRate="3"/>
+					<SuperelevationRate radius="2449" eRate="3"/>
+				</SuperelevationDesignSpeed>
+				<TransitionLengthTables>
+				<TransitionLengthTable name="1 Lane rate of rotation 3.5% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="60" tLength="0"/>
+							<TransitionLength radius="59" tLength="1"/>
+							<TransitionLength radius="13" tLength="4"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="100" tLength="0"/>
+							<TransitionLength radius="99" tLength="1"/>
+							<TransitionLength radius="23" tLength="5"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="150" tLength="0"/>
+							<TransitionLength radius="145" tLength="1"/>
+							<TransitionLength radius="36" tLength="6"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="195" tLength="2"/>
+							<TransitionLength radius="52" tLength="7"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="300" tLength="0"/>
+							<TransitionLength radius="295" tLength="2"/>
+							<TransitionLength radius="71" tLength="8"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="345" tLength="3"/>
+							<TransitionLength radius="93" tLength="10"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="545" tLength="3"/>
+							<TransitionLength radius="146" tLength="12"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="795" tLength="4"/>
+							<TransitionLength radius="220" tLength="14"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="5"/>
+							<TransitionLength radius="314" tLength="17"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="6"/>
+							<TransitionLength radius="467" tLength="19"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="9"/>
+							<TransitionLength radius="759" tLength="21"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="11"/>
+							<TransitionLength radius="1094" tLength="24"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="1100"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2995" tLength="13"/>
+							<TransitionLength radius="1445" tLength="26"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3695" tLength="14"/>
+							<TransitionLength radius="1799" tLength="29"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4495" tLength="15"/>
+							<TransitionLength radius="2111" tLength="31"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4995" tLength="16"/>
+							<TransitionLength radius="2449" tLength="33"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane rate of rotation 2.5% per secs"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="60" tLength="0"/>
+							<TransitionLength radius="59" tLength="1"/>
+							<TransitionLength radius="13" tLength="5"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="100" tLength="0"/>
+							<TransitionLength radius="99" tLength="2"/>
+							<TransitionLength radius="23" tLength="7"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="150" tLength="0"/>
+							<TransitionLength radius="145" tLength="2"/>
+							<TransitionLength radius="36" tLength="8"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="195" tLength="3"/>
+							<TransitionLength radius="52" tLength="10"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="300" tLength="0"/>
+							<TransitionLength radius="295" tLength="3"/>
+							<TransitionLength radius="71" tLength="12"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="345" tLength="4"/>
+							<TransitionLength radius="93" tLength="13"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="545" tLength="4"/>
+							<TransitionLength radius="146" tLength="17"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="795" tLength="6"/>
+							<TransitionLength radius="220" tLength="20"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="7"/>
+							<TransitionLength radius="314" tLength="23"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="8"/>
+							<TransitionLength radius="467" tLength="27"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="12"/>
+							<TransitionLength radius="759" tLength="30"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="15"/>
+							<TransitionLength radius="1094" tLength="33"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2995" tLength="18"/>
+							<TransitionLength radius="1445" tLength="37"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3695" tLength="19"/>
+							<TransitionLength radius="1799" tLength="40"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4495" tLength="20"/>
+							<TransitionLength radius="2111" tLength="43"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4995" tLength="23"/>
+							<TransitionLength radius="2449" tLength="47"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane rate of rotation 2% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="60" tLength="0"/>
+							<TransitionLength radius="59" tLength="1"/>
+							<TransitionLength radius="13" tLength="6"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="100" tLength="0"/>
+							<TransitionLength radius="99" tLength="2"/>
+							<TransitionLength radius="23" tLength="8"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="150" tLength="0"/>
+							<TransitionLength radius="145" tLength="3"/>
+							<TransitionLength radius="36" tLength="10"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="195" tLength="3"/>
+							<TransitionLength radius="52" tLength="13"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="300" tLength="0"/>
+							<TransitionLength radius="295" tLength="4"/>
+							<TransitionLength radius="71" tLength="15"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="345" tLength="5"/>
+							<TransitionLength radius="93" tLength="17"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="545" tLength="6"/>
+							<TransitionLength radius="146" tLength="21"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="795" tLength="7"/>
+							<TransitionLength radius="220" tLength="25"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="8"/>
+							<TransitionLength radius="314" tLength="29"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="10"/>
+							<TransitionLength radius="467" tLength="33"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="15"/>
+							<TransitionLength radius="759" tLength="38"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="19"/>
+							<TransitionLength radius="1094" tLength="42"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2995" tLength="22"/>
+							<TransitionLength radius="1445" tLength="46"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3695" tLength="24"/>
+							<TransitionLength radius="1799" tLength="50"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4495" tLength="25"/>
+							<TransitionLength radius="2111" tLength="54"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4995" tLength="29"/>
+							<TransitionLength radius="2449" tLength="58"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable>
+						</TransitionLengthTables>
+						</SuperelevationTable>
+						<SuperelevationTable name="TRANSIT NZ 6%">
+						<SuperelevationDesignSpeed speed="15"><SuperelevationRate radius="50" eRate="NC"/>
+					<SuperelevationRate radius="49" eRate="3"/>
+					<SuperelevationRate radius="13" eRate="3"/>
+					<SuperelevationRate radius="10" eRate="4"/>
+					<SuperelevationRate radius="8" eRate="5"/>
+					<SuperelevationRate radius="7" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="20"><SuperelevationRate radius="90" eRate="NC"/>
+					<SuperelevationRate radius="89" eRate="3"/>
+					<SuperelevationRate radius="23" eRate="3"/>
+					<SuperelevationRate radius="17" eRate="4"/>
+					<SuperelevationRate radius="14" eRate="5"/>
+					<SuperelevationRate radius="12" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="25"><SuperelevationRate radius="120" eRate="NC"/>
+					<SuperelevationRate radius="119" eRate="3"/>
+					<SuperelevationRate radius="36" eRate="3"/>
+					<SuperelevationRate radius="27" eRate="4"/>
+					<SuperelevationRate radius="22" eRate="5"/>
+					<SuperelevationRate radius="18" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="30"><SuperelevationRate radius="200" eRate="NC"/>
+					<SuperelevationRate radius="199" eRate="3"/>
+					<SuperelevationRate radius="52" eRate="3"/>
+					<SuperelevationRate radius="39" eRate="4"/>
+					<SuperelevationRate radius="31" eRate="5"/>
+					<SuperelevationRate radius="26" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="35"><SuperelevationRate radius="250" eRate="NC"/>
+					<SuperelevationRate radius="249" eRate="3"/>
+					<SuperelevationRate radius="72" eRate="3"/>
+					<SuperelevationRate radius="53" eRate="4"/>
+					<SuperelevationRate radius="43" eRate="5"/>
+					<SuperelevationRate radius="36" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="40"><SuperelevationRate radius="350" eRate="NC"/>
+					<SuperelevationRate radius="349" eRate="3"/>
+					<SuperelevationRate radius="92" eRate="3"/>
+					<SuperelevationRate radius="70" eRate="4"/>
+					<SuperelevationRate radius="56" eRate="5"/>
+					<SuperelevationRate radius="47" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="50"><SuperelevationRate radius="550" eRate="NC"/>
+					<SuperelevationRate radius="549" eRate="3"/>
+					<SuperelevationRate radius="145" eRate="3"/>
+					<SuperelevationRate radius="110" eRate="4"/>
+					<SuperelevationRate radius="88" eRate="5"/>
+					<SuperelevationRate radius="73" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="60"><SuperelevationRate radius="800" eRate="NC"/>
+					<SuperelevationRate radius="795" eRate="3"/>
+					<SuperelevationRate radius="220" eRate="3"/>
+					<SuperelevationRate radius="165" eRate="4"/>
+					<SuperelevationRate radius="132" eRate="5"/>
+					<SuperelevationRate radius="110" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="70"><SuperelevationRate radius="1100" eRate="NC"/>
+					<SuperelevationRate radius="1095" eRate="3"/>
+					<SuperelevationRate radius="310" eRate="3"/>
+					<SuperelevationRate radius="235" eRate="4"/>
+					<SuperelevationRate radius="190" eRate="5"/>
+					<SuperelevationRate radius="157" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="80"><SuperelevationRate radius="1500" eRate="NC"/>
+					<SuperelevationRate radius="1495" eRate="3"/>
+					<SuperelevationRate radius="460" eRate="3"/>
+					<SuperelevationRate radius="350" eRate="4"/>
+					<SuperelevationRate radius="280" eRate="5"/>
+					<SuperelevationRate radius="233" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="90"><SuperelevationRate radius="1900" eRate="NC"/>
+					<SuperelevationRate radius="1895" eRate="3"/>
+					<SuperelevationRate radius="750" eRate="3"/>
+					<SuperelevationRate radius="575" eRate="4"/>
+					<SuperelevationRate radius="455" eRate="5"/>
+					<SuperelevationRate radius="379" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="100"><SuperelevationRate radius="2400" eRate="NC"/>
+					<SuperelevationRate radius="2395" eRate="3"/>
+					<SuperelevationRate radius="1100" eRate="3"/>
+					<SuperelevationRate radius="825" eRate="4"/>
+					<SuperelevationRate radius="660" eRate="5"/>
+					<SuperelevationRate radius="547" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="110"><SuperelevationRate radius="3000" eRate="NC"/>
+					<SuperelevationRate radius="2995" eRate="3"/>
+					<SuperelevationRate radius="1450" eRate="3"/>
+					<SuperelevationRate radius="1075" eRate="4"/>
+					<SuperelevationRate radius="875" eRate="5"/>
+					<SuperelevationRate radius="723" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="120"><SuperelevationRate radius="3700" eRate="NC"/>
+					<SuperelevationRate radius="3695" eRate="3"/>
+					<SuperelevationRate radius="1780" eRate="3"/>
+					<SuperelevationRate radius="1350" eRate="4"/>
+					<SuperelevationRate radius="1075" eRate="5"/>
+					<SuperelevationRate radius="900" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="130"><SuperelevationRate radius="4500" eRate="NC"/>
+					<SuperelevationRate radius="4495" eRate="3"/>
+					<SuperelevationRate radius="2100" eRate="3"/>
+					<SuperelevationRate radius="1600" eRate="4"/>
+					<SuperelevationRate radius="1275" eRate="5"/>
+					<SuperelevationRate radius="1056" eRate="6"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="140"><SuperelevationRate radius="5000" eRate="NC"/>
+					<SuperelevationRate radius="4995" eRate="3"/>
+					<SuperelevationRate radius="2450" eRate="3"/>
+					<SuperelevationRate radius="1850" eRate="4"/>
+					<SuperelevationRate radius="1475" eRate="5"/>
+					<SuperelevationRate radius="1224" eRate="6"/>
+				</SuperelevationDesignSpeed><TransitionLengthTables><TransitionLengthTable name="1 Lane Rate of rotation 2% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="2"/>
+							<TransitionLength radius="13" tLength="6"/>
+							<TransitionLength radius="10" tLength="8"/>
+							<TransitionLength radius="8" tLength="10"/>
+							<TransitionLength radius="7" tLength="13"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="2"/>
+							<TransitionLength radius="23" tLength="8"/>
+							<TransitionLength radius="17" tLength="11"/>
+							<TransitionLength radius="14" tLength="14"/>
+							<TransitionLength radius="12" tLength="17"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="119" tLength="3"/>
+							<TransitionLength radius="36" tLength="11"/>
+							<TransitionLength radius="27" tLength="14"/>
+							<TransitionLength radius="22" tLength="17"/>
+							<TransitionLength radius="18" tLength="21"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="199" tLength="3"/>
+							<TransitionLength radius="52" tLength="13"/>
+							<TransitionLength radius="39" tLength="17"/>
+							<TransitionLength radius="31" tLength="21"/>
+							<TransitionLength radius="26" tLength="25"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="249" tLength="4"/>
+							<TransitionLength radius="72" tLength="14"/>
+							<TransitionLength radius="53" tLength="20"/>
+							<TransitionLength radius="43" tLength="24"/>
+							<TransitionLength radius="36" tLength="29"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="349" tLength="4"/>
+							<TransitionLength radius="92" tLength="17"/>
+							<TransitionLength radius="70" tLength="22"/>
+							<TransitionLength radius="56" tLength="28"/>
+							<TransitionLength radius="47" tLength="33"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="549" tLength="6"/>
+							<TransitionLength radius="145" tLength="21"/>
+							<TransitionLength radius="110" tLength="28"/>
+							<TransitionLength radius="88" tLength="34"/>
+							<TransitionLength radius="73" tLength="42"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="795" tLength="7"/>
+							<TransitionLength radius="220" tLength="25"/>
+							<TransitionLength radius="165" tLength="33"/>
+							<TransitionLength radius="132" tLength="42"/>
+							<TransitionLength radius="110" tLength="50"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="8"/>
+							<TransitionLength radius="310" tLength="30"/>
+							<TransitionLength radius="235" tLength="39"/>
+							<TransitionLength radius="190" tLength="48"/>
+							<TransitionLength radius="157" tLength="58"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="10"/>
+							<TransitionLength radius="460" tLength="34"/>
+							<TransitionLength radius="350" tLength="44"/>
+							<TransitionLength radius="280" tLength="56"/>
+							<TransitionLength radius="233" tLength="67"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="15"/>
+							<TransitionLength radius="750" tLength="38"/>
+							<TransitionLength radius="575" tLength="49"/>
+							<TransitionLength radius="455" tLength="63"/>
+							<TransitionLength radius="379" tLength="75"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="19"/>
+							<TransitionLength radius="1100" tLength="41"/>
+							<TransitionLength radius="825" tLength="55"/>
+							<TransitionLength radius="660" tLength="69"/>
+							<TransitionLength radius="547" tLength="83"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2995" tLength="22"/>
+							<TransitionLength radius="1450" tLength="46"/>
+							<TransitionLength radius="1075" tLength="62"/>
+							<TransitionLength radius="875" tLength="76"/>
+							<TransitionLength radius="723" tLength="92"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3695" tLength="24"/>
+							<TransitionLength radius="1780" tLength="51"/>
+							<TransitionLength radius="1350" tLength="67"/>
+							<TransitionLength radius="1075" tLength="84"/>
+							<TransitionLength radius="900" tLength="100"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4495" tLength="25"/>
+							<TransitionLength radius="2100" tLength="54"/>
+							<TransitionLength radius="1600" tLength="71"/>
+							<TransitionLength radius="1275" tLength="90"/>
+							<TransitionLength radius="1056" tLength="108"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4995" tLength="29"/>
+							<TransitionLength radius="2450" tLength="58"/>
+							<TransitionLength radius="1850" tLength="77"/>
+							<TransitionLength radius="1475" tLength="97"/>
+							<TransitionLength radius="1224" tLength="117"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane Rate of rotation 2.5% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="1"/>
+							<TransitionLength radius="13" tLength="5"/>
+							<TransitionLength radius="10" tLength="7"/>
+							<TransitionLength radius="8" tLength="8"/>
+							<TransitionLength radius="7" tLength="10"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="2"/>
+							<TransitionLength radius="23" tLength="7"/>
+							<TransitionLength radius="17" tLength="9"/>
+							<TransitionLength radius="14" tLength="11"/>
+							<TransitionLength radius="12" tLength="13"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="119" tLength="3"/>
+							<TransitionLength radius="36" tLength="8"/>
+							<TransitionLength radius="27" tLength="11"/>
+							<TransitionLength radius="22" tLength="14"/>
+							<TransitionLength radius="18" tLength="17"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="199" tLength="3"/>
+							<TransitionLength radius="52" tLength="10"/>
+							<TransitionLength radius="39" tLength="13"/>
+							<TransitionLength radius="31" tLength="17"/>
+							<TransitionLength radius="26" tLength="20"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="249" tLength="3"/>
+							<TransitionLength radius="72" tLength="12"/>
+							<TransitionLength radius="53" tLength="16"/>
+							<TransitionLength radius="43" tLength="19"/>
+							<TransitionLength radius="36" tLength="23"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="349" tLength="4"/>
+							<TransitionLength radius="92" tLength="14"/>
+							<TransitionLength radius="70" tLength="18"/>
+							<TransitionLength radius="56" tLength="22"/>
+							<TransitionLength radius="47" tLength="27"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="549" tLength="4"/>
+							<TransitionLength radius="145" tLength="17"/>
+							<TransitionLength radius="110" tLength="22"/>
+							<TransitionLength radius="88" tLength="28"/>
+							<TransitionLength radius="73" tLength="33"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="795" tLength="6"/>
+							<TransitionLength radius="220" tLength="20"/>
+							<TransitionLength radius="165" tLength="27"/>
+							<TransitionLength radius="132" tLength="33"/>
+							<TransitionLength radius="110" tLength="40"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="7"/>
+							<TransitionLength radius="310" tLength="24"/>
+							<TransitionLength radius="235" tLength="31"/>
+							<TransitionLength radius="190" tLength="39"/>
+							<TransitionLength radius="157" tLength="47"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="8"/>
+							<TransitionLength radius="460" tLength="27"/>
+							<TransitionLength radius="350" tLength="36"/>
+							<TransitionLength radius="280" tLength="44"/>
+							<TransitionLength radius="233" tLength="53"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="12"/>
+							<TransitionLength radius="750" tLength="30"/>
+							<TransitionLength radius="575" tLength="40"/>
+							<TransitionLength radius="455" tLength="50"/>
+							<TransitionLength radius="379" tLength="60"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="15"/>
+							<TransitionLength radius="1100" tLength="33"/>
+							<TransitionLength radius="825" tLength="44"/>
+							<TransitionLength radius="660" tLength="55"/>
+							<TransitionLength radius="547" tLength="67"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2995" tLength="18"/>
+							<TransitionLength radius="1450" tLength="37"/>
+							<TransitionLength radius="1075" tLength="49"/>
+							<TransitionLength radius="875" tLength="61"/>
+							<TransitionLength radius="723" tLength="73"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3695" tLength="19"/>
+							<TransitionLength radius="1780" tLength="40"/>
+							<TransitionLength radius="1350" tLength="53"/>
+							<TransitionLength radius="1075" tLength="67"/>
+							<TransitionLength radius="900" tLength="80"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4495" tLength="20"/>
+							<TransitionLength radius="2100" tLength="44"/>
+							<TransitionLength radius="1600" tLength="57"/>
+							<TransitionLength radius="1275" tLength="72"/>
+							<TransitionLength radius="1056" tLength="87"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4995" tLength="23"/>
+							<TransitionLength radius="2450" tLength="47"/>
+							<TransitionLength radius="1850" tLength="62"/>
+							<TransitionLength radius="1475" tLength="77"/>
+							<TransitionLength radius="1224" tLength="93"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane rate of rotation 3.5% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="1"/>
+							<TransitionLength radius="13" tLength="4"/>
+							<TransitionLength radius="10" tLength="5"/>
+							<TransitionLength radius="8" tLength="6"/>
+							<TransitionLength radius="7" tLength="7"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="1"/>
+							<TransitionLength radius="23" tLength="5"/>
+							<TransitionLength radius="17" tLength="7"/>
+							<TransitionLength radius="14" tLength="8"/>
+							<TransitionLength radius="12" tLength="10"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="119" tLength="2"/>
+							<TransitionLength radius="36" tLength="6"/>
+							<TransitionLength radius="27" tLength="8"/>
+							<TransitionLength radius="22" tLength="10"/>
+							<TransitionLength radius="18" tLength="12"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="199" tLength="2"/>
+							<TransitionLength radius="52" tLength="7"/>
+							<TransitionLength radius="39" tLength="10"/>
+							<TransitionLength radius="31" tLength="12"/>
+							<TransitionLength radius="26" tLength="14"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="249" tLength="2"/>
+							<TransitionLength radius="72" tLength="8"/>
+							<TransitionLength radius="53" tLength="11"/>
+							<TransitionLength radius="43" tLength="14"/>
+							<TransitionLength radius="36" tLength="17"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="349" tLength="3"/>
+							<TransitionLength radius="92" tLength="10"/>
+							<TransitionLength radius="70" tLength="13"/>
+							<TransitionLength radius="56" tLength="16"/>
+							<TransitionLength radius="47" tLength="19"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="549" tLength="3"/>
+							<TransitionLength radius="145" tLength="12"/>
+							<TransitionLength radius="110" tLength="16"/>
+							<TransitionLength radius="88" tLength="20"/>
+							<TransitionLength radius="73" tLength="24"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="795" tLength="4"/>
+							<TransitionLength radius="220" tLength="14"/>
+							<TransitionLength radius="165" tLength="19"/>
+							<TransitionLength radius="132" tLength="24"/>
+							<TransitionLength radius="110" tLength="29"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="5"/>
+							<TransitionLength radius="310" tLength="17"/>
+							<TransitionLength radius="235" tLength="22"/>
+							<TransitionLength radius="190" tLength="28"/>
+							<TransitionLength radius="157" tLength="33"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="6"/>
+							<TransitionLength radius="460" tLength="19"/>
+							<TransitionLength radius="350" tLength="25"/>
+							<TransitionLength radius="280" tLength="32"/>
+							<TransitionLength radius="233" tLength="38"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="9"/>
+							<TransitionLength radius="750" tLength="22"/>
+							<TransitionLength radius="575" tLength="28"/>
+							<TransitionLength radius="455" tLength="36"/>
+							<TransitionLength radius="379" tLength="43"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="11"/>
+							<TransitionLength radius="1100" tLength="24"/>
+							<TransitionLength radius="825" tLength="32"/>
+							<TransitionLength radius="660" tLength="39"/>
+							<TransitionLength radius="547" tLength="48"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2995" tLength="13"/>
+							<TransitionLength radius="1450" tLength="26"/>
+							<TransitionLength radius="1075" tLength="35"/>
+							<TransitionLength radius="875" tLength="43"/>
+							<TransitionLength radius="723" tLength="52"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3695" tLength="14"/>
+							<TransitionLength radius="1780" tLength="29"/>
+							<TransitionLength radius="1350" tLength="38"/>
+							<TransitionLength radius="1075" tLength="48"/>
+							<TransitionLength radius="900" tLength="57"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4495" tLength="15"/>
+							<TransitionLength radius="2100" tLength="31"/>
+							<TransitionLength radius="1600" tLength="41"/>
+							<TransitionLength radius="1275" tLength="51"/>
+							<TransitionLength radius="1056" tLength="62"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4995" tLength="16"/>
+							<TransitionLength radius="2450" tLength="33"/>
+							<TransitionLength radius="1850" tLength="44"/>
+							<TransitionLength radius="1475" tLength="55"/>
+							<TransitionLength radius="1224" tLength="67"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="2 Lanes"><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="25"/>
+							<TransitionLength radius="220" tLength="25"/>
+							<TransitionLength radius="200" tLength="28"/>
+							<TransitionLength radius="190" tLength="29"/>
+							<TransitionLength radius="180" tLength="31"/>
+							<TransitionLength radius="170" tLength="32"/>
+							<TransitionLength radius="160" tLength="34"/>
+							<TransitionLength radius="150" tLength="37"/>
+							<TransitionLength radius="140" tLength="39"/>
+							<TransitionLength radius="130" tLength="42"/>
+							<TransitionLength radius="120" tLength="46"/>
+							<TransitionLength radius="115" tLength="48"/>
+							<TransitionLength radius="110" tLength="50"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="30"/>
+							<TransitionLength radius="310" tLength="30"/>
+							<TransitionLength radius="280" tLength="33"/>
+							<TransitionLength radius="260" tLength="35"/>
+							<TransitionLength radius="240" tLength="38"/>
+							<TransitionLength radius="220" tLength="42"/>
+							<TransitionLength radius="200" tLength="46"/>
+							<TransitionLength radius="180" tLength="51"/>
+							<TransitionLength radius="160" tLength="57"/>
+							<TransitionLength radius="157" tLength="58"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1200" tLength="34"/>
+							<TransitionLength radius="460" tLength="34"/>
+							<TransitionLength radius="400" tLength="39"/>
+							<TransitionLength radius="350" tLength="44"/>
+							<TransitionLength radius="320" tLength="49"/>
+							<TransitionLength radius="300" tLength="52"/>
+							<TransitionLength radius="280" tLength="56"/>
+							<TransitionLength radius="260" tLength="60"/>
+							<TransitionLength radius="240" tLength="65"/>
+							<TransitionLength radius="233" tLength="67"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="38"/>
+							<TransitionLength radius="758" tLength="38"/>
+							<TransitionLength radius="700" tLength="41"/>
+							<TransitionLength radius="600" tLength="47"/>
+							<TransitionLength radius="550" tLength="52"/>
+							<TransitionLength radius="500" tLength="57"/>
+							<TransitionLength radius="480" tLength="59"/>
+							<TransitionLength radius="460" tLength="62"/>
+							<TransitionLength radius="440" tLength="65"/>
+							<TransitionLength radius="420" tLength="68"/>
+							<TransitionLength radius="400" tLength="71"/>
+							<TransitionLength radius="379" tLength="75"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="42"/>
+							<TransitionLength radius="1090" tLength="42"/>
+							<TransitionLength radius="1000" tLength="46"/>
+							<TransitionLength radius="900" tLength="51"/>
+							<TransitionLength radius="800" tLength="57"/>
+							<TransitionLength radius="700" tLength="65"/>
+							<TransitionLength radius="650" tLength="70"/>
+							<TransitionLength radius="600" tLength="76"/>
+							<TransitionLength radius="575" tLength="79"/>
+							<TransitionLength radius="547" tLength="83"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="46"/>
+							<TransitionLength radius="1440" tLength="46"/>
+							<TransitionLength radius="1300" tLength="51"/>
+							<TransitionLength radius="1200" tLength="55"/>
+							<TransitionLength radius="1100" tLength="60"/>
+							<TransitionLength radius="1000" tLength="66"/>
+							<TransitionLength radius="950" tLength="70"/>
+							<TransitionLength radius="900" tLength="74"/>
+							<TransitionLength radius="850" tLength="78"/>
+							<TransitionLength radius="800" tLength="83"/>
+							<TransitionLength radius="750" tLength="88"/>
+							<TransitionLength radius="723" tLength="92"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="50"/>
+							<TransitionLength radius="1800" tLength="50"/>
+							<TransitionLength radius="1500" tLength="60"/>
+							<TransitionLength radius="1400" tLength="64"/>
+							<TransitionLength radius="1300" tLength="69"/>
+							<TransitionLength radius="1200" tLength="75"/>
+							<TransitionLength radius="1100" tLength="82"/>
+							<TransitionLength radius="1000" tLength="90"/>
+							<TransitionLength radius="950" tLength="95"/>
+							<TransitionLength radius="900" tLength="100"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="54"/>
+							<TransitionLength radius="2110" tLength="54"/>
+							<TransitionLength radius="2000" tLength="57"/>
+							<TransitionLength radius="1750" tLength="65"/>
+							<TransitionLength radius="1500" tLength="76"/>
+							<TransitionLength radius="1400" tLength="82"/>
+							<TransitionLength radius="1300" tLength="88"/>
+							<TransitionLength radius="1200" tLength="95"/>
+							<TransitionLength radius="1100" tLength="104"/>
+							<TransitionLength radius="1056" tLength="108"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="3 Lanes"><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="32"/>
+							<TransitionLength radius="220" tLength="32"/>
+							<TransitionLength radius="200" tLength="35"/>
+							<TransitionLength radius="190" tLength="37"/>
+							<TransitionLength radius="180" tLength="39"/>
+							<TransitionLength radius="170" tLength="41"/>
+							<TransitionLength radius="160" tLength="44"/>
+							<TransitionLength radius="150" tLength="47"/>
+							<TransitionLength radius="140" tLength="50"/>
+							<TransitionLength radius="130" tLength="54"/>
+							<TransitionLength radius="120" tLength="58"/>
+							<TransitionLength radius="115" tLength="61"/>
+							<TransitionLength radius="110" tLength="64"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="35"/>
+							<TransitionLength radius="310" tLength="35"/>
+							<TransitionLength radius="280" tLength="39"/>
+							<TransitionLength radius="260" tLength="42"/>
+							<TransitionLength radius="240" tLength="46"/>
+							<TransitionLength radius="220" tLength="50"/>
+							<TransitionLength radius="200" tLength="55"/>
+							<TransitionLength radius="180" tLength="61"/>
+							<TransitionLength radius="160" tLength="69"/>
+							<TransitionLength radius="157" tLength="70"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1200" tLength="38"/>
+							<TransitionLength radius="460" tLength="38"/>
+							<TransitionLength radius="400" tLength="44"/>
+							<TransitionLength radius="350" tLength="50"/>
+							<TransitionLength radius="320" tLength="55"/>
+							<TransitionLength radius="300" tLength="59"/>
+							<TransitionLength radius="280" tLength="63"/>
+							<TransitionLength radius="260" tLength="68"/>
+							<TransitionLength radius="240" tLength="74"/>
+							<TransitionLength radius="233" tLength="71"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="41"/>
+							<TransitionLength radius="758" tLength="41"/>
+							<TransitionLength radius="700" tLength="45"/>
+							<TransitionLength radius="600" tLength="52"/>
+							<TransitionLength radius="550" tLength="57"/>
+							<TransitionLength radius="500" tLength="62"/>
+							<TransitionLength radius="480" tLength="65"/>
+							<TransitionLength radius="460" tLength="68"/>
+							<TransitionLength radius="440" tLength="71"/>
+							<TransitionLength radius="420" tLength="74"/>
+							<TransitionLength radius="400" tLength="78"/>
+							<TransitionLength radius="379" tLength="82"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="44"/>
+							<TransitionLength radius="1090" tLength="44"/>
+							<TransitionLength radius="1000" tLength="48"/>
+							<TransitionLength radius="900" tLength="53"/>
+							<TransitionLength radius="800" tLength="60"/>
+							<TransitionLength radius="700" tLength="69"/>
+							<TransitionLength radius="650" tLength="74"/>
+							<TransitionLength radius="600" tLength="80"/>
+							<TransitionLength radius="575" tLength="83"/>
+							<TransitionLength radius="547" tLength="88"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="47"/>
+							<TransitionLength radius="1440" tLength="47"/>
+							<TransitionLength radius="1300" tLength="52"/>
+							<TransitionLength radius="1200" tLength="57"/>
+							<TransitionLength radius="1100" tLength="62"/>
+							<TransitionLength radius="1000" tLength="68"/>
+							<TransitionLength radius="950" tLength="72"/>
+							<TransitionLength radius="900" tLength="76"/>
+							<TransitionLength radius="850" tLength="80"/>
+							<TransitionLength radius="800" tLength="85"/>
+							<TransitionLength radius="750" tLength="91"/>
+							<TransitionLength radius="723" tLength="94"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="50"/>
+							<TransitionLength radius="1800" tLength="50"/>
+							<TransitionLength radius="1500" tLength="60"/>
+							<TransitionLength radius="1400" tLength="64"/>
+							<TransitionLength radius="1300" tLength="69"/>
+							<TransitionLength radius="1200" tLength="75"/>
+							<TransitionLength radius="1100" tLength="82"/>
+							<TransitionLength radius="1000" tLength="90"/>
+							<TransitionLength radius="950" tLength="95"/>
+							<TransitionLength radius="900" tLength="100"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="54"/>
+							<TransitionLength radius="2110" tLength="54"/>
+							<TransitionLength radius="2000" tLength="57"/>
+							<TransitionLength radius="1750" tLength="65"/>
+							<TransitionLength radius="1500" tLength="76"/>
+							<TransitionLength radius="1400" tLength="82"/>
+							<TransitionLength radius="1300" tLength="88"/>
+							<TransitionLength radius="1200" tLength="95"/>
+							<TransitionLength radius="1100" tLength="104"/>
+							<TransitionLength radius="1056" tLength="108"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable></TransitionLengthTables></SuperelevationTable><SuperelevationTable name="TRANSIT NZ 7%"><SuperelevationDesignSpeed speed="15"><SuperelevationRate radius="50" eRate="NC"/>
+					<SuperelevationRate radius="49" eRate="3"/>
+					<SuperelevationRate radius="13" eRate="3"/>
+					<SuperelevationRate radius="9" eRate="4"/>
+					<SuperelevationRate radius="8" eRate="5"/>
+					<SuperelevationRate radius="7" eRate="6"/>
+					<SuperelevationRate radius="6" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="20"><SuperelevationRate radius="90" eRate="NC"/>
+					<SuperelevationRate radius="89" eRate="3"/>
+					<SuperelevationRate radius="23" eRate="3"/>
+					<SuperelevationRate radius="17" eRate="4"/>
+					<SuperelevationRate radius="12" eRate="6"/>
+					<SuperelevationRate radius="11" eRate="6"/>
+					<SuperelevationRate radius="10" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="25"><SuperelevationRate radius="120" eRate="NC"/>
+					<SuperelevationRate radius="119" eRate="3"/>
+					<SuperelevationRate radius="36" eRate="3"/>
+					<SuperelevationRate radius="27" eRate="4"/>
+					<SuperelevationRate radius="22" eRate="5"/>
+					<SuperelevationRate radius="18" eRate="6"/>
+					<SuperelevationRate radius="16" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="30"><SuperelevationRate radius="200" eRate="NC"/>
+					<SuperelevationRate radius="195" eRate="3"/>
+					<SuperelevationRate radius="52" eRate="3"/>
+					<SuperelevationRate radius="39" eRate="4"/>
+					<SuperelevationRate radius="31" eRate="5"/>
+					<SuperelevationRate radius="26" eRate="6"/>
+					<SuperelevationRate radius="22" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="35"><SuperelevationRate radius="250" eRate="NC"/>
+					<SuperelevationRate radius="245" eRate="3"/>
+					<SuperelevationRate radius="71" eRate="3"/>
+					<SuperelevationRate radius="54" eRate="4"/>
+					<SuperelevationRate radius="43" eRate="5"/>
+					<SuperelevationRate radius="35" eRate="6"/>
+					<SuperelevationRate radius="31" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="40"><SuperelevationRate radius="350" eRate="NC"/>
+					<SuperelevationRate radius="345" eRate="3"/>
+					<SuperelevationRate radius="92" eRate="3"/>
+					<SuperelevationRate radius="70" eRate="4"/>
+					<SuperelevationRate radius="56" eRate="5"/>
+					<SuperelevationRate radius="47" eRate="6"/>
+					<SuperelevationRate radius="40" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="50"><SuperelevationRate radius="550" eRate="NC"/>
+					<SuperelevationRate radius="545" eRate="3"/>
+					<SuperelevationRate radius="145" eRate="3"/>
+					<SuperelevationRate radius="110" eRate="4"/>
+					<SuperelevationRate radius="87" eRate="5"/>
+					<SuperelevationRate radius="73" eRate="6"/>
+					<SuperelevationRate radius="62" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="60"><SuperelevationRate radius="800" eRate="NC"/>
+					<SuperelevationRate radius="795" eRate="3"/>
+					<SuperelevationRate radius="220" eRate="3"/>
+					<SuperelevationRate radius="165" eRate="4"/>
+					<SuperelevationRate radius="135" eRate="5"/>
+					<SuperelevationRate radius="110" eRate="6"/>
+					<SuperelevationRate radius="94" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="70"><SuperelevationRate radius="1100" eRate="NC"/>
+					<SuperelevationRate radius="1095" eRate="3"/>
+					<SuperelevationRate radius="310" eRate="3"/>
+					<SuperelevationRate radius="235" eRate="4"/>
+					<SuperelevationRate radius="190" eRate="5"/>
+					<SuperelevationRate radius="160" eRate="6"/>
+					<SuperelevationRate radius="134" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="80"><SuperelevationRate radius="1500" eRate="NC"/>
+					<SuperelevationRate radius="1495" eRate="3"/>
+					<SuperelevationRate radius="470" eRate="3"/>
+					<SuperelevationRate radius="350" eRate="4"/>
+					<SuperelevationRate radius="275" eRate="5"/>
+					<SuperelevationRate radius="230" eRate="6"/>
+					<SuperelevationRate radius="200" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="90"><SuperelevationRate radius="1900" eRate="NC"/>
+					<SuperelevationRate radius="1895" eRate="3"/>
+					<SuperelevationRate radius="750" eRate="3"/>
+					<SuperelevationRate radius="700" eRate="3"/>
+					<SuperelevationRate radius="500" eRate="5"/>
+					<SuperelevationRate radius="400" eRate="6"/>
+					<SuperelevationRate radius="325" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="100"><SuperelevationRate radius="2400" eRate="NC"/>
+					<SuperelevationRate radius="2395" eRate="3"/>
+					<SuperelevationRate radius="1100" eRate="3"/>
+					<SuperelevationRate radius="850" eRate="4"/>
+					<SuperelevationRate radius="600" eRate="5"/>
+					<SuperelevationRate radius="575" eRate="6"/>
+					<SuperelevationRate radius="469" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="110"><SuperelevationRate radius="3000" eRate="NC"/>
+					<SuperelevationRate radius="2995" eRate="3"/>
+					<SuperelevationRate radius="1450" eRate="3"/>
+					<SuperelevationRate radius="1200" eRate="4"/>
+					<SuperelevationRate radius="900" eRate="5"/>
+					<SuperelevationRate radius="800" eRate="5"/>
+					<SuperelevationRate radius="619" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="120"><SuperelevationRate radius="3700" eRate="NC"/>
+					<SuperelevationRate radius="3695" eRate="3"/>
+					<SuperelevationRate radius="1800" eRate="3"/>
+					<SuperelevationRate radius="1600" eRate="3"/>
+					<SuperelevationRate radius="1200" eRate="4"/>
+					<SuperelevationRate radius="1000" eRate="5"/>
+					<SuperelevationRate radius="771" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="130"><SuperelevationRate radius="4500" eRate="NC"/>
+					<SuperelevationRate radius="4495" eRate="3"/>
+					<SuperelevationRate radius="2100" eRate="3"/>
+					<SuperelevationRate radius="1800" eRate="4"/>
+					<SuperelevationRate radius="1300" eRate="5"/>
+					<SuperelevationRate radius="1100" eRate="6"/>
+					<SuperelevationRate radius="905" eRate="7"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="140"><SuperelevationRate radius="5000" eRate="NC"/>
+					<SuperelevationRate radius="4995" eRate="3"/>
+					<SuperelevationRate radius="2450" eRate="3"/>
+					<SuperelevationRate radius="2200" eRate="3"/>
+					<SuperelevationRate radius="1800" eRate="4"/>
+					<SuperelevationRate radius="1400" eRate="5"/>
+					<SuperelevationRate radius="1049" eRate="7"/>
+				</SuperelevationDesignSpeed><TransitionLengthTables><TransitionLengthTable name="1 Lane rate of rotation 2% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="2"/>
+							<TransitionLength radius="13" tLength="6"/>
+							<TransitionLength radius="9" tLength="9"/>
+							<TransitionLength radius="8" tLength="10"/>
+							<TransitionLength radius="7" tLength="12"/>
+							<TransitionLength radius="6" tLength="15"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="2"/>
+							<TransitionLength radius="23" tLength="8"/>
+							<TransitionLength radius="17" tLength="11"/>
+							<TransitionLength radius="12" tLength="16"/>
+							<TransitionLength radius="11" tLength="18"/>
+							<TransitionLength radius="10" tLength="19"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="119" tLength="3"/>
+							<TransitionLength radius="36" tLength="11"/>
+							<TransitionLength radius="27" tLength="14"/>
+							<TransitionLength radius="22" tLength="17"/>
+							<TransitionLength radius="18" tLength="21"/>
+							<TransitionLength radius="16" tLength="24"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="195" tLength="3"/>
+							<TransitionLength radius="52" tLength="13"/>
+							<TransitionLength radius="39" tLength="17"/>
+							<TransitionLength radius="31" tLength="21"/>
+							<TransitionLength radius="26" tLength="25"/>
+							<TransitionLength radius="22" tLength="29"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="245" tLength="4"/>
+							<TransitionLength radius="71" tLength="15"/>
+							<TransitionLength radius="54" tLength="19"/>
+							<TransitionLength radius="43" tLength="24"/>
+							<TransitionLength radius="35" tLength="30"/>
+							<TransitionLength radius="31" tLength="34"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="345" tLength="5"/>
+							<TransitionLength radius="92" tLength="17"/>
+							<TransitionLength radius="70" tLength="22"/>
+							<TransitionLength radius="56" tLength="28"/>
+							<TransitionLength radius="47" tLength="33"/>
+							<TransitionLength radius="40" tLength="39"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="545" tLength="6"/>
+							<TransitionLength radius="145" tLength="21"/>
+							<TransitionLength radius="110" tLength="28"/>
+							<TransitionLength radius="87" tLength="35"/>
+							<TransitionLength radius="73" tLength="42"/>
+							<TransitionLength radius="62" tLength="49"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="795" tLength="7"/>
+							<TransitionLength radius="220" tLength="25"/>
+							<TransitionLength radius="165" tLength="33"/>
+							<TransitionLength radius="135" tLength="41"/>
+							<TransitionLength radius="110" tLength="50"/>
+							<TransitionLength radius="94" tLength="58"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="8"/>
+							<TransitionLength radius="310" tLength="30"/>
+							<TransitionLength radius="235" tLength="39"/>
+							<TransitionLength radius="190" tLength="48"/>
+							<TransitionLength radius="160" tLength="57"/>
+							<TransitionLength radius="134" tLength="68"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="10"/>
+							<TransitionLength radius="470" tLength="33"/>
+							<TransitionLength radius="350" tLength="44"/>
+							<TransitionLength radius="275" tLength="57"/>
+							<TransitionLength radius="230" tLength="68"/>
+							<TransitionLength radius="200" tLength="78"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="15"/>
+							<TransitionLength radius="750" tLength="38"/>
+							<TransitionLength radius="700" tLength="41"/>
+							<TransitionLength radius="500" tLength="57"/>
+							<TransitionLength radius="400" tLength="71"/>
+							<TransitionLength radius="325" tLength="88"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="19"/>
+							<TransitionLength radius="1100" tLength="41"/>
+							<TransitionLength radius="850" tLength="54"/>
+							<TransitionLength radius="600" tLength="76"/>
+							<TransitionLength radius="575" tLength="79"/>
+							<TransitionLength radius="469" tLength="97"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2995" tLength="22"/>
+							<TransitionLength radius="1450" tLength="46"/>
+							<TransitionLength radius="1200" tLength="55"/>
+							<TransitionLength radius="900" tLength="74"/>
+							<TransitionLength radius="800" tLength="83"/>
+							<TransitionLength radius="619" tLength="107"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3695" tLength="24"/>
+							<TransitionLength radius="1800" tLength="50"/>
+							<TransitionLength radius="1600" tLength="56"/>
+							<TransitionLength radius="1200" tLength="75"/>
+							<TransitionLength radius="1000" tLength="90"/>
+							<TransitionLength radius="771" tLength="117"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4495" tLength="25"/>
+							<TransitionLength radius="2100" tLength="54"/>
+							<TransitionLength radius="1800" tLength="64"/>
+							<TransitionLength radius="1300" tLength="88"/>
+							<TransitionLength radius="1100" tLength="104"/>
+							<TransitionLength radius="905" tLength="126"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4995" tLength="29"/>
+							<TransitionLength radius="2450" tLength="58"/>
+							<TransitionLength radius="2200" tLength="65"/>
+							<TransitionLength radius="1800" tLength="79"/>
+							<TransitionLength radius="1400" tLength="102"/>
+							<TransitionLength radius="1049" tLength="136"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane rate of rotation 2.5% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="1"/>
+							<TransitionLength radius="13" tLength="5"/>
+							<TransitionLength radius="9" tLength="7"/>
+							<TransitionLength radius="8" tLength="8"/>
+							<TransitionLength radius="7" tLength="9"/>
+							<TransitionLength radius="6" tLength="12"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="2"/>
+							<TransitionLength radius="23" tLength="7"/>
+							<TransitionLength radius="17" tLength="9"/>
+							<TransitionLength radius="12" tLength="13"/>
+							<TransitionLength radius="11" tLength="14"/>
+							<TransitionLength radius="10" tLength="16"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="119" tLength="3"/>
+							<TransitionLength radius="36" tLength="8"/>
+							<TransitionLength radius="27" tLength="11"/>
+							<TransitionLength radius="22" tLength="14"/>
+							<TransitionLength radius="18" tLength="17"/>
+							<TransitionLength radius="16" tLength="19"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="195" tLength="3"/>
+							<TransitionLength radius="52" tLength="10"/>
+							<TransitionLength radius="39" tLength="13"/>
+							<TransitionLength radius="31" tLength="17"/>
+							<TransitionLength radius="26" tLength="20"/>
+							<TransitionLength radius="22" tLength="23"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="245" tLength="3"/>
+							<TransitionLength radius="71" tLength="12"/>
+							<TransitionLength radius="54" tLength="15"/>
+							<TransitionLength radius="43" tLength="19"/>
+							<TransitionLength radius="35" tLength="24"/>
+							<TransitionLength radius="31" tLength="27"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="345" tLength="4"/>
+							<TransitionLength radius="92" tLength="14"/>
+							<TransitionLength radius="70" tLength="18"/>
+							<TransitionLength radius="56" tLength="22"/>
+							<TransitionLength radius="47" tLength="26"/>
+							<TransitionLength radius="40" tLength="31"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="545" tLength="4"/>
+							<TransitionLength radius="145" tLength="17"/>
+							<TransitionLength radius="110" tLength="22"/>
+							<TransitionLength radius="87" tLength="28"/>
+							<TransitionLength radius="73" tLength="33"/>
+							<TransitionLength radius="62" tLength="39"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="795" tLength="6"/>
+							<TransitionLength radius="220" tLength="20"/>
+							<TransitionLength radius="165" tLength="27"/>
+							<TransitionLength radius="135" tLength="33"/>
+							<TransitionLength radius="110" tLength="40"/>
+							<TransitionLength radius="94" tLength="47"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="7"/>
+							<TransitionLength radius="310" tLength="24"/>
+							<TransitionLength radius="235" tLength="31"/>
+							<TransitionLength radius="190" tLength="39"/>
+							<TransitionLength radius="160" tLength="46"/>
+							<TransitionLength radius="134" tLength="54"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="8"/>
+							<TransitionLength radius="470" tLength="26"/>
+							<TransitionLength radius="350" tLength="36"/>
+							<TransitionLength radius="275" tLength="45"/>
+							<TransitionLength radius="230" tLength="54"/>
+							<TransitionLength radius="200" tLength="62"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="12"/>
+							<TransitionLength radius="750" tLength="30"/>
+							<TransitionLength radius="700" tLength="33"/>
+							<TransitionLength radius="500" tLength="46"/>
+							<TransitionLength radius="400" tLength="57"/>
+							<TransitionLength radius="325" tLength="70"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="15"/>
+							<TransitionLength radius="1100" tLength="33"/>
+							<TransitionLength radius="850" tLength="43"/>
+							<TransitionLength radius="600" tLength="61"/>
+							<TransitionLength radius="575" tLength="63"/>
+							<TransitionLength radius="469" tLength="78"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2995" tLength="18"/>
+							<TransitionLength radius="1450" tLength="37"/>
+							<TransitionLength radius="1200" tLength="44"/>
+							<TransitionLength radius="900" tLength="59"/>
+							<TransitionLength radius="800" tLength="66"/>
+							<TransitionLength radius="619" tLength="86"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3695" tLength="19"/>
+							<TransitionLength radius="1800" tLength="40"/>
+							<TransitionLength radius="1600" tLength="45"/>
+							<TransitionLength radius="1200" tLength="60"/>
+							<TransitionLength radius="1000" tLength="72"/>
+							<TransitionLength radius="771" tLength="93"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4495" tLength="20"/>
+							<TransitionLength radius="2100" tLength="44"/>
+							<TransitionLength radius="1800" tLength="51"/>
+							<TransitionLength radius="1300" tLength="70"/>
+							<TransitionLength radius="1100" tLength="83"/>
+							<TransitionLength radius="905" tLength="101"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4995" tLength="23"/>
+							<TransitionLength radius="2450" tLength="47"/>
+							<TransitionLength radius="2200" tLength="52"/>
+							<TransitionLength radius="1800" tLength="63"/>
+							<TransitionLength radius="1400" tLength="82"/>
+							<TransitionLength radius="1049" tLength="109"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane rate of rotation 3.5% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="1"/>
+							<TransitionLength radius="13" tLength="4"/>
+							<TransitionLength radius="9" tLength="5"/>
+							<TransitionLength radius="8" tLength="6"/>
+							<TransitionLength radius="7" tLength="7"/>
+							<TransitionLength radius="6" tLength="8"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="1"/>
+							<TransitionLength radius="23" tLength="5"/>
+							<TransitionLength radius="17" tLength="7"/>
+							<TransitionLength radius="12" tLength="9"/>
+							<TransitionLength radius="11" tLength="10"/>
+							<TransitionLength radius="10" tLength="11"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="119" tLength="2"/>
+							<TransitionLength radius="36" tLength="6"/>
+							<TransitionLength radius="27" tLength="8"/>
+							<TransitionLength radius="22" tLength="10"/>
+							<TransitionLength radius="18" tLength="12"/>
+							<TransitionLength radius="16" tLength="14"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="195" tLength="2"/>
+							<TransitionLength radius="52" tLength="7"/>
+							<TransitionLength radius="39" tLength="10"/>
+							<TransitionLength radius="31" tLength="12"/>
+							<TransitionLength radius="26" tLength="14"/>
+							<TransitionLength radius="22" tLength="17"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="245" tLength="2"/>
+							<TransitionLength radius="71" tLength="8"/>
+							<TransitionLength radius="54" tLength="11"/>
+							<TransitionLength radius="43" tLength="14"/>
+							<TransitionLength radius="35" tLength="17"/>
+							<TransitionLength radius="31" tLength="19"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="345" tLength="3"/>
+							<TransitionLength radius="92" tLength="10"/>
+							<TransitionLength radius="70" tLength="13"/>
+							<TransitionLength radius="56" tLength="16"/>
+							<TransitionLength radius="47" tLength="19"/>
+							<TransitionLength radius="40" tLength="22"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="545" tLength="3"/>
+							<TransitionLength radius="145" tLength="12"/>
+							<TransitionLength radius="110" tLength="16"/>
+							<TransitionLength radius="87" tLength="20"/>
+							<TransitionLength radius="73" tLength="24"/>
+							<TransitionLength radius="62" tLength="28"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="795" tLength="4"/>
+							<TransitionLength radius="220" tLength="14"/>
+							<TransitionLength radius="165" tLength="19"/>
+							<TransitionLength radius="135" tLength="23"/>
+							<TransitionLength radius="110" tLength="29"/>
+							<TransitionLength radius="94" tLength="33"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="5"/>
+							<TransitionLength radius="310" tLength="17"/>
+							<TransitionLength radius="235" tLength="22"/>
+							<TransitionLength radius="190" tLength="28"/>
+							<TransitionLength radius="160" tLength="33"/>
+							<TransitionLength radius="134" tLength="39"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="6"/>
+							<TransitionLength radius="470" tLength="19"/>
+							<TransitionLength radius="350" tLength="25"/>
+							<TransitionLength radius="275" tLength="32"/>
+							<TransitionLength radius="230" tLength="39"/>
+							<TransitionLength radius="200" tLength="44"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="9"/>
+							<TransitionLength radius="750" tLength="22"/>
+							<TransitionLength radius="700" tLength="23"/>
+							<TransitionLength radius="500" tLength="33"/>
+							<TransitionLength radius="400" tLength="41"/>
+							<TransitionLength radius="325" tLength="50"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="11"/>
+							<TransitionLength radius="1100" tLength="24"/>
+							<TransitionLength radius="850" tLength="31"/>
+							<TransitionLength radius="600" tLength="43"/>
+							<TransitionLength radius="575" tLength="45"/>
+							<TransitionLength radius="469" tLength="56"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2995" tLength="13"/>
+							<TransitionLength radius="1450" tLength="26"/>
+							<TransitionLength radius="1200" tLength="32"/>
+							<TransitionLength radius="900" tLength="42"/>
+							<TransitionLength radius="800" tLength="47"/>
+							<TransitionLength radius="619" tLength="61"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3695" tLength="14"/>
+							<TransitionLength radius="1800" tLength="29"/>
+							<TransitionLength radius="1600" tLength="32"/>
+							<TransitionLength radius="1200" tLength="43"/>
+							<TransitionLength radius="1000" tLength="51"/>
+							<TransitionLength radius="771" tLength="67"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4495" tLength="15"/>
+							<TransitionLength radius="2100" tLength="31"/>
+							<TransitionLength radius="1800" tLength="36"/>
+							<TransitionLength radius="1300" tLength="50"/>
+							<TransitionLength radius="1100" tLength="59"/>
+							<TransitionLength radius="905" tLength="72"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4995" tLength="16"/>
+							<TransitionLength radius="2450" tLength="33"/>
+							<TransitionLength radius="2200" tLength="37"/>
+							<TransitionLength radius="1800" tLength="45"/>
+							<TransitionLength radius="1400" tLength="58"/>
+							<TransitionLength radius="1049" tLength="78"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="2 Lanes"><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="25"/>
+							<TransitionLength radius="220" tLength="25"/>
+							<TransitionLength radius="200" tLength="28"/>
+							<TransitionLength radius="190" tLength="29"/>
+							<TransitionLength radius="180" tLength="31"/>
+							<TransitionLength radius="160" tLength="34"/>
+							<TransitionLength radius="150" tLength="37"/>
+							<TransitionLength radius="140" tLength="39"/>
+							<TransitionLength radius="130" tLength="42"/>
+							<TransitionLength radius="120" tLength="46"/>
+							<TransitionLength radius="110" tLength="50"/>
+							<TransitionLength radius="100" tLength="55"/>
+							<TransitionLength radius="94" tLength="58"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="30"/>
+							<TransitionLength radius="310" tLength="30"/>
+							<TransitionLength radius="300" tLength="31"/>
+							<TransitionLength radius="250" tLength="37"/>
+							<TransitionLength radius="200" tLength="46"/>
+							<TransitionLength radius="180" tLength="51"/>
+							<TransitionLength radius="170" tLength="54"/>
+							<TransitionLength radius="165" tLength="55"/>
+							<TransitionLength radius="160" tLength="57"/>
+							<TransitionLength radius="155" tLength="59"/>
+							<TransitionLength radius="150" tLength="61"/>
+							<TransitionLength radius="145" tLength="63"/>
+							<TransitionLength radius="140" tLength="65"/>
+							<TransitionLength radius="134" tLength="68"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="34"/>
+							<TransitionLength radius="500" tLength="34"/>
+							<TransitionLength radius="460" tLength="34"/>
+							<TransitionLength radius="400" tLength="39"/>
+							<TransitionLength radius="350" tLength="44"/>
+							<TransitionLength radius="300" tLength="52"/>
+							<TransitionLength radius="250" tLength="62"/>
+							<TransitionLength radius="230" tLength="68"/>
+							<TransitionLength radius="220" tLength="71"/>
+							<TransitionLength radius="210" tLength="74"/>
+							<TransitionLength radius="200" tLength="78"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="38"/>
+							<TransitionLength radius="750" tLength="38"/>
+							<TransitionLength radius="700" tLength="41"/>
+							<TransitionLength radius="650" tLength="44"/>
+							<TransitionLength radius="600" tLength="47"/>
+							<TransitionLength radius="550" tLength="52"/>
+							<TransitionLength radius="500" tLength="57"/>
+							<TransitionLength radius="450" tLength="63"/>
+							<TransitionLength radius="400" tLength="71"/>
+							<TransitionLength radius="350" tLength="81"/>
+							<TransitionLength radius="325" tLength="88"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="42"/>
+							<TransitionLength radius="1091" tLength="42"/>
+							<TransitionLength radius="900" tLength="51"/>
+							<TransitionLength radius="800" tLength="57"/>
+							<TransitionLength radius="700" tLength="65"/>
+							<TransitionLength radius="650" tLength="70"/>
+							<TransitionLength radius="600" tLength="76"/>
+							<TransitionLength radius="550" tLength="83"/>
+							<TransitionLength radius="500" tLength="91"/>
+							<TransitionLength radius="480" tLength="95"/>
+							<TransitionLength radius="469" tLength="97"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="46"/>
+							<TransitionLength radius="1440" tLength="46"/>
+							<TransitionLength radius="1400" tLength="47"/>
+							<TransitionLength radius="1200" tLength="55"/>
+							<TransitionLength radius="1100" tLength="60"/>
+							<TransitionLength radius="1000" tLength="66"/>
+							<TransitionLength radius="950" tLength="70"/>
+							<TransitionLength radius="900" tLength="74"/>
+							<TransitionLength radius="850" tLength="78"/>
+							<TransitionLength radius="800" tLength="83"/>
+							<TransitionLength radius="750" tLength="88"/>
+							<TransitionLength radius="700" tLength="95"/>
+							<TransitionLength radius="650" tLength="102"/>
+							<TransitionLength radius="619" tLength="107"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="3 Lanes"><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="32"/>
+							<TransitionLength radius="220" tLength="32"/>
+							<TransitionLength radius="200" tLength="35"/>
+							<TransitionLength radius="190" tLength="37"/>
+							<TransitionLength radius="180" tLength="39"/>
+							<TransitionLength radius="160" tLength="44"/>
+							<TransitionLength radius="150" tLength="47"/>
+							<TransitionLength radius="140" tLength="50"/>
+							<TransitionLength radius="130" tLength="54"/>
+							<TransitionLength radius="120" tLength="58"/>
+							<TransitionLength radius="110" tLength="64"/>
+							<TransitionLength radius="100" tLength="70"/>
+							<TransitionLength radius="94" tLength="74"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="35"/>
+							<TransitionLength radius="310" tLength="35"/>
+							<TransitionLength radius="300" tLength="37"/>
+							<TransitionLength radius="250" tLength="44"/>
+							<TransitionLength radius="200" tLength="55"/>
+							<TransitionLength radius="180" tLength="61"/>
+							<TransitionLength radius="170" tLength="65"/>
+							<TransitionLength radius="165" tLength="66"/>
+							<TransitionLength radius="160" tLength="69"/>
+							<TransitionLength radius="155" tLength="71"/>
+							<TransitionLength radius="150" tLength="73"/>
+							<TransitionLength radius="145" tLength="76"/>
+							<TransitionLength radius="140" tLength="78"/>
+							<TransitionLength radius="134" tLength="82"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="38"/>
+							<TransitionLength radius="500" tLength="38"/>
+							<TransitionLength radius="460" tLength="38"/>
+							<TransitionLength radius="400" tLength="44"/>
+							<TransitionLength radius="350" tLength="50"/>
+							<TransitionLength radius="300" tLength="59"/>
+							<TransitionLength radius="250" tLength="71"/>
+							<TransitionLength radius="230" tLength="77"/>
+							<TransitionLength radius="220" tLength="80"/>
+							<TransitionLength radius="210" tLength="84"/>
+							<TransitionLength radius="200" tLength="88"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="42"/>
+							<TransitionLength radius="750" tLength="42"/>
+							<TransitionLength radius="700" tLength="45"/>
+							<TransitionLength radius="650" tLength="48"/>
+							<TransitionLength radius="600" tLength="52"/>
+							<TransitionLength radius="550" tLength="57"/>
+							<TransitionLength radius="500" tLength="62"/>
+							<TransitionLength radius="450" tLength="69"/>
+							<TransitionLength radius="400" tLength="78"/>
+							<TransitionLength radius="350" tLength="89"/>
+							<TransitionLength radius="325" tLength="96"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="44"/>
+							<TransitionLength radius="1091" tLength="44"/>
+							<TransitionLength radius="900" tLength="53"/>
+							<TransitionLength radius="800" tLength="60"/>
+							<TransitionLength radius="700" tLength="69"/>
+							<TransitionLength radius="650" tLength="74"/>
+							<TransitionLength radius="600" tLength="80"/>
+							<TransitionLength radius="550" tLength="87"/>
+							<TransitionLength radius="500" tLength="96"/>
+							<TransitionLength radius="480" tLength="100"/>
+							<TransitionLength radius="469" tLength="102"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="47"/>
+							<TransitionLength radius="1440" tLength="47"/>
+							<TransitionLength radius="1400" tLength="49"/>
+							<TransitionLength radius="1200" tLength="57"/>
+							<TransitionLength radius="1100" tLength="62"/>
+							<TransitionLength radius="1000" tLength="68"/>
+							<TransitionLength radius="950" tLength="72"/>
+							<TransitionLength radius="900" tLength="76"/>
+							<TransitionLength radius="850" tLength="80"/>
+							<TransitionLength radius="800" tLength="85"/>
+							<TransitionLength radius="750" tLength="91"/>
+							<TransitionLength radius="700" tLength="97"/>
+							<TransitionLength radius="650" tLength="105"/>
+							<TransitionLength radius="619" tLength="110"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable></TransitionLengthTables></SuperelevationTable><SuperelevationTable name="TRANSIT NZ 8%"><SuperelevationDesignSpeed speed="15"><SuperelevationRate radius="50" eRate="NC"/>
+					<SuperelevationRate radius="49" eRate="3"/>
+					<SuperelevationRate radius="13" eRate="3"/>
+					<SuperelevationRate radius="10" eRate="4"/>
+					<SuperelevationRate radius="8" eRate="5"/>
+					<SuperelevationRate radius="7" eRate="6"/>
+					<SuperelevationRate radius="6" eRate="7"/>
+					<SuperelevationRate radius="5" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="20"><SuperelevationRate radius="90" eRate="NC"/>
+					<SuperelevationRate radius="89" eRate="3"/>
+					<SuperelevationRate radius="23" eRate="3"/>
+					<SuperelevationRate radius="17" eRate="4"/>
+					<SuperelevationRate radius="14" eRate="5"/>
+					<SuperelevationRate radius="12" eRate="6"/>
+					<SuperelevationRate radius="10" eRate="7"/>
+					<SuperelevationRate radius="9" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="25"><SuperelevationRate radius="120" eRate="NC"/>
+					<SuperelevationRate radius="119" eRate="3"/>
+					<SuperelevationRate radius="36" eRate="3"/>
+					<SuperelevationRate radius="27" eRate="4"/>
+					<SuperelevationRate radius="22" eRate="5"/>
+					<SuperelevationRate radius="19" eRate="6"/>
+					<SuperelevationRate radius="16" eRate="7"/>
+					<SuperelevationRate radius="14" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="30"><SuperelevationRate radius="200" eRate="NC"/>
+					<SuperelevationRate radius="195" eRate="3"/>
+					<SuperelevationRate radius="52" eRate="3"/>
+					<SuperelevationRate radius="38" eRate="4"/>
+					<SuperelevationRate radius="31" eRate="5"/>
+					<SuperelevationRate radius="26" eRate="6"/>
+					<SuperelevationRate radius="22" eRate="7"/>
+					<SuperelevationRate radius="20" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="35"><SuperelevationRate radius="250" eRate="NC"/>
+					<SuperelevationRate radius="245" eRate="3"/>
+					<SuperelevationRate radius="72" eRate="3"/>
+					<SuperelevationRate radius="53" eRate="4"/>
+					<SuperelevationRate radius="43" eRate="5"/>
+					<SuperelevationRate radius="35" eRate="6"/>
+					<SuperelevationRate radius="30" eRate="7"/>
+					<SuperelevationRate radius="27" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="40"><SuperelevationRate radius="350" eRate="NC"/>
+					<SuperelevationRate radius="345" eRate="3"/>
+					<SuperelevationRate radius="92" eRate="3"/>
+					<SuperelevationRate radius="70" eRate="4"/>
+					<SuperelevationRate radius="56" eRate="5"/>
+					<SuperelevationRate radius="47" eRate="6"/>
+					<SuperelevationRate radius="40" eRate="7"/>
+					<SuperelevationRate radius="35" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="50"><SuperelevationRate radius="550" eRate="NC"/>
+					<SuperelevationRate radius="545" eRate="3"/>
+					<SuperelevationRate radius="145" eRate="3"/>
+					<SuperelevationRate radius="110" eRate="4"/>
+					<SuperelevationRate radius="87" eRate="5"/>
+					<SuperelevationRate radius="73" eRate="6"/>
+					<SuperelevationRate radius="62" eRate="7"/>
+					<SuperelevationRate radius="55" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="60"><SuperelevationRate radius="800" eRate="NC"/>
+					<SuperelevationRate radius="790" eRate="3"/>
+					<SuperelevationRate radius="220" eRate="3"/>
+					<SuperelevationRate radius="165" eRate="4"/>
+					<SuperelevationRate radius="135" eRate="5"/>
+					<SuperelevationRate radius="110" eRate="6"/>
+					<SuperelevationRate radius="95" eRate="7"/>
+					<SuperelevationRate radius="83" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="70"><SuperelevationRate radius="1100" eRate="NC"/>
+					<SuperelevationRate radius="1095" eRate="3"/>
+					<SuperelevationRate radius="310" eRate="3"/>
+					<SuperelevationRate radius="235" eRate="4"/>
+					<SuperelevationRate radius="190" eRate="5"/>
+					<SuperelevationRate radius="160" eRate="6"/>
+					<SuperelevationRate radius="135" eRate="7"/>
+					<SuperelevationRate radius="118" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="80"><SuperelevationRate radius="1500" eRate="NC"/>
+					<SuperelevationRate radius="1495" eRate="3"/>
+					<SuperelevationRate radius="465" eRate="3"/>
+					<SuperelevationRate radius="350" eRate="4"/>
+					<SuperelevationRate radius="280" eRate="5"/>
+					<SuperelevationRate radius="235" eRate="6"/>
+					<SuperelevationRate radius="200" eRate="7"/>
+					<SuperelevationRate radius="175" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="90"><SuperelevationRate radius="1900" eRate="NC"/>
+					<SuperelevationRate radius="1895" eRate="3"/>
+					<SuperelevationRate radius="750" eRate="3"/>
+					<SuperelevationRate radius="575" eRate="4"/>
+					<SuperelevationRate radius="455" eRate="5"/>
+					<SuperelevationRate radius="380" eRate="6"/>
+					<SuperelevationRate radius="325" eRate="7"/>
+					<SuperelevationRate radius="285" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="100"><SuperelevationRate radius="2400" eRate="NC"/>
+					<SuperelevationRate radius="2395" eRate="3"/>
+					<SuperelevationRate radius="1100" eRate="3"/>
+					<SuperelevationRate radius="825" eRate="4"/>
+					<SuperelevationRate radius="660" eRate="5"/>
+					<SuperelevationRate radius="550" eRate="6"/>
+					<SuperelevationRate radius="470" eRate="7"/>
+					<SuperelevationRate radius="410" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="110"><SuperelevationRate radius="3000" eRate="NC"/>
+					<SuperelevationRate radius="2900" eRate="3"/>
+					<SuperelevationRate radius="1450" eRate="3"/>
+					<SuperelevationRate radius="1075" eRate="4"/>
+					<SuperelevationRate radius="875" eRate="5"/>
+					<SuperelevationRate radius="725" eRate="6"/>
+					<SuperelevationRate radius="620" eRate="7"/>
+					<SuperelevationRate radius="542" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="120"><SuperelevationRate radius="3700" eRate="NC"/>
+					<SuperelevationRate radius="3600" eRate="3"/>
+					<SuperelevationRate radius="1800" eRate="3"/>
+					<SuperelevationRate radius="1350" eRate="4"/>
+					<SuperelevationRate radius="1075" eRate="5"/>
+					<SuperelevationRate radius="900" eRate="6"/>
+					<SuperelevationRate radius="775" eRate="7"/>
+					<SuperelevationRate radius="675" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="130"><SuperelevationRate radius="4500" eRate="NC"/>
+					<SuperelevationRate radius="4400" eRate="3"/>
+					<SuperelevationRate radius="2100" eRate="3"/>
+					<SuperelevationRate radius="1600" eRate="4"/>
+					<SuperelevationRate radius="1275" eRate="5"/>
+					<SuperelevationRate radius="1050" eRate="6"/>
+					<SuperelevationRate radius="900" eRate="7"/>
+					<SuperelevationRate radius="792" eRate="8"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="140"><SuperelevationRate radius="5000" eRate="NC"/>
+					<SuperelevationRate radius="4900" eRate="3"/>
+					<SuperelevationRate radius="2450" eRate="3"/>
+					<SuperelevationRate radius="2100" eRate="3"/>
+					<SuperelevationRate radius="1850" eRate="4"/>
+					<SuperelevationRate radius="1475" eRate="5"/>
+					<SuperelevationRate radius="1225" eRate="6"/>
+					<SuperelevationRate radius="1050" eRate="7"/>
+					<SuperelevationRate radius="918" eRate="8"/>
+				</SuperelevationDesignSpeed><TransitionLengthTables><TransitionLengthTable name="1 Lane rate of rotation 2% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="2"/>
+							<TransitionLength radius="13" tLength="6"/>
+							<TransitionLength radius="10" tLength="8"/>
+							<TransitionLength radius="8" tLength="10"/>
+							<TransitionLength radius="7" tLength="12"/>
+							<TransitionLength radius="6" tLength="14"/>
+							<TransitionLength radius="5" tLength="17"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="2"/>
+							<TransitionLength radius="23" tLength="8"/>
+							<TransitionLength radius="17" tLength="11"/>
+							<TransitionLength radius="14" tLength="14"/>
+							<TransitionLength radius="12" tLength="16"/>
+							<TransitionLength radius="10" tLength="19"/>
+							<TransitionLength radius="9" tLength="22"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="119" tLength="3"/>
+							<TransitionLength radius="36" tLength="11"/>
+							<TransitionLength radius="27" tLength="14"/>
+							<TransitionLength radius="22" tLength="17"/>
+							<TransitionLength radius="19" tLength="20"/>
+							<TransitionLength radius="16" tLength="24"/>
+							<TransitionLength radius="14" tLength="28"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="195" tLength="3"/>
+							<TransitionLength radius="52" tLength="13"/>
+							<TransitionLength radius="38" tLength="17"/>
+							<TransitionLength radius="31" tLength="21"/>
+							<TransitionLength radius="26" tLength="25"/>
+							<TransitionLength radius="22" tLength="30"/>
+							<TransitionLength radius="20" tLength="33"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="245" tLength="4"/>
+							<TransitionLength radius="72" tLength="14"/>
+							<TransitionLength radius="53" tLength="20"/>
+							<TransitionLength radius="43" tLength="24"/>
+							<TransitionLength radius="35" tLength="30"/>
+							<TransitionLength radius="30" tLength="35"/>
+							<TransitionLength radius="27" tLength="39"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="345" tLength="5"/>
+							<TransitionLength radius="92" tLength="17"/>
+							<TransitionLength radius="70" tLength="22"/>
+							<TransitionLength radius="56" tLength="28"/>
+							<TransitionLength radius="47" tLength="33"/>
+							<TransitionLength radius="40" tLength="39"/>
+							<TransitionLength radius="35" tLength="44"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="545" tLength="6"/>
+							<TransitionLength radius="145" tLength="21"/>
+							<TransitionLength radius="110" tLength="28"/>
+							<TransitionLength radius="87" tLength="35"/>
+							<TransitionLength radius="73" tLength="42"/>
+							<TransitionLength radius="62" tLength="49"/>
+							<TransitionLength radius="55" tLength="56"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="790" tLength="7"/>
+							<TransitionLength radius="220" tLength="25"/>
+							<TransitionLength radius="165" tLength="33"/>
+							<TransitionLength radius="135" tLength="41"/>
+							<TransitionLength radius="110" tLength="50"/>
+							<TransitionLength radius="95" tLength="58"/>
+							<TransitionLength radius="83" tLength="67"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="8"/>
+							<TransitionLength radius="310" tLength="30"/>
+							<TransitionLength radius="235" tLength="39"/>
+							<TransitionLength radius="190" tLength="48"/>
+							<TransitionLength radius="160" tLength="57"/>
+							<TransitionLength radius="135" tLength="68"/>
+							<TransitionLength radius="118" tLength="78"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="10"/>
+							<TransitionLength radius="465" tLength="33"/>
+							<TransitionLength radius="350" tLength="44"/>
+							<TransitionLength radius="280" tLength="56"/>
+							<TransitionLength radius="235" tLength="66"/>
+							<TransitionLength radius="200" tLength="78"/>
+							<TransitionLength radius="175" tLength="89"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="15"/>
+							<TransitionLength radius="750" tLength="38"/>
+							<TransitionLength radius="575" tLength="49"/>
+							<TransitionLength radius="455" tLength="63"/>
+							<TransitionLength radius="380" tLength="75"/>
+							<TransitionLength radius="325" tLength="88"/>
+							<TransitionLength radius="285" tLength="100"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="19"/>
+							<TransitionLength radius="1100" tLength="41"/>
+							<TransitionLength radius="825" tLength="55"/>
+							<TransitionLength radius="660" tLength="69"/>
+							<TransitionLength radius="550" tLength="83"/>
+							<TransitionLength radius="470" tLength="97"/>
+							<TransitionLength radius="410" tLength="111"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2900" tLength="23"/>
+							<TransitionLength radius="1450" tLength="46"/>
+							<TransitionLength radius="1075" tLength="62"/>
+							<TransitionLength radius="875" tLength="76"/>
+							<TransitionLength radius="725" tLength="91"/>
+							<TransitionLength radius="620" tLength="107"/>
+							<TransitionLength radius="542" tLength="122"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3600" tLength="25"/>
+							<TransitionLength radius="1800" tLength="50"/>
+							<TransitionLength radius="1350" tLength="67"/>
+							<TransitionLength radius="1075" tLength="84"/>
+							<TransitionLength radius="900" tLength="100"/>
+							<TransitionLength radius="775" tLength="116"/>
+							<TransitionLength radius="675" tLength="133"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4400" tLength="26"/>
+							<TransitionLength radius="2100" tLength="54"/>
+							<TransitionLength radius="1600" tLength="71"/>
+							<TransitionLength radius="1275" tLength="90"/>
+							<TransitionLength radius="1050" tLength="109"/>
+							<TransitionLength radius="900" tLength="127"/>
+							<TransitionLength radius="792" tLength="144"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4900" tLength="29"/>
+							<TransitionLength radius="2450" tLength="58"/>
+							<TransitionLength radius="2100" tLength="68"/>
+							<TransitionLength radius="1850" tLength="77"/>
+							<TransitionLength radius="1475" tLength="97"/>
+							<TransitionLength radius="1225" tLength="117"/>
+							<TransitionLength radius="1050" tLength="136"/>
+							<TransitionLength radius="918" tLength="156"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane rate of rotation 2.5% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="1"/>
+							<TransitionLength radius="13" tLength="5"/>
+							<TransitionLength radius="10" tLength="7"/>
+							<TransitionLength radius="8" tLength="8"/>
+							<TransitionLength radius="7" tLength="9"/>
+							<TransitionLength radius="6" tLength="11"/>
+							<TransitionLength radius="5" tLength="13"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="2"/>
+							<TransitionLength radius="23" tLength="7"/>
+							<TransitionLength radius="17" tLength="9"/>
+							<TransitionLength radius="14" tLength="11"/>
+							<TransitionLength radius="12" tLength="13"/>
+							<TransitionLength radius="10" tLength="16"/>
+							<TransitionLength radius="9" tLength="18"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="119" tLength="3"/>
+							<TransitionLength radius="36" tLength="8"/>
+							<TransitionLength radius="27" tLength="11"/>
+							<TransitionLength radius="22" tLength="14"/>
+							<TransitionLength radius="19" tLength="16"/>
+							<TransitionLength radius="16" tLength="19"/>
+							<TransitionLength radius="14" tLength="22"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="195" tLength="3"/>
+							<TransitionLength radius="52" tLength="10"/>
+							<TransitionLength radius="38" tLength="14"/>
+							<TransitionLength radius="31" tLength="17"/>
+							<TransitionLength radius="26" tLength="20"/>
+							<TransitionLength radius="22" tLength="24"/>
+							<TransitionLength radius="20" tLength="27"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="245" tLength="3"/>
+							<TransitionLength radius="72" tLength="12"/>
+							<TransitionLength radius="53" tLength="16"/>
+							<TransitionLength radius="43" tLength="19"/>
+							<TransitionLength radius="35" tLength="24"/>
+							<TransitionLength radius="30" tLength="28"/>
+							<TransitionLength radius="27" tLength="31"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="345" tLength="4"/>
+							<TransitionLength radius="92" tLength="14"/>
+							<TransitionLength radius="70" tLength="18"/>
+							<TransitionLength radius="56" tLength="22"/>
+							<TransitionLength radius="47" tLength="26"/>
+							<TransitionLength radius="40" tLength="31"/>
+							<TransitionLength radius="35" tLength="36"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="545" tLength="4"/>
+							<TransitionLength radius="145" tLength="17"/>
+							<TransitionLength radius="110" tLength="22"/>
+							<TransitionLength radius="87" tLength="28"/>
+							<TransitionLength radius="73" tLength="33"/>
+							<TransitionLength radius="62" tLength="39"/>
+							<TransitionLength radius="55" tLength="44"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="790" tLength="6"/>
+							<TransitionLength radius="220" tLength="20"/>
+							<TransitionLength radius="165" tLength="27"/>
+							<TransitionLength radius="135" tLength="33"/>
+							<TransitionLength radius="110" tLength="40"/>
+							<TransitionLength radius="95" tLength="46"/>
+							<TransitionLength radius="83" tLength="53"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="7"/>
+							<TransitionLength radius="310" tLength="24"/>
+							<TransitionLength radius="235" tLength="31"/>
+							<TransitionLength radius="190" tLength="39"/>
+							<TransitionLength radius="160" tLength="46"/>
+							<TransitionLength radius="135" tLength="54"/>
+							<TransitionLength radius="118" tLength="62"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="8"/>
+							<TransitionLength radius="465" tLength="27"/>
+							<TransitionLength radius="350" tLength="36"/>
+							<TransitionLength radius="280" tLength="44"/>
+							<TransitionLength radius="235" tLength="53"/>
+							<TransitionLength radius="200" tLength="62"/>
+							<TransitionLength radius="175" tLength="71"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="12"/>
+							<TransitionLength radius="750" tLength="30"/>
+							<TransitionLength radius="575" tLength="40"/>
+							<TransitionLength radius="455" tLength="50"/>
+							<TransitionLength radius="380" tLength="60"/>
+							<TransitionLength radius="325" tLength="70"/>
+							<TransitionLength radius="285" tLength="80"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="15"/>
+							<TransitionLength radius="1100" tLength="33"/>
+							<TransitionLength radius="825" tLength="44"/>
+							<TransitionLength radius="660" tLength="55"/>
+							<TransitionLength radius="550" tLength="66"/>
+							<TransitionLength radius="470" tLength="78"/>
+							<TransitionLength radius="410" tLength="89"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2900" tLength="18"/>
+							<TransitionLength radius="1450" tLength="37"/>
+							<TransitionLength radius="1075" tLength="49"/>
+							<TransitionLength radius="875" tLength="61"/>
+							<TransitionLength radius="725" tLength="73"/>
+							<TransitionLength radius="620" tLength="85"/>
+							<TransitionLength radius="542" tLength="98"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3600" tLength="20"/>
+							<TransitionLength radius="1800" tLength="40"/>
+							<TransitionLength radius="1350" tLength="53"/>
+							<TransitionLength radius="1075" tLength="67"/>
+							<TransitionLength radius="900" tLength="80"/>
+							<TransitionLength radius="775" tLength="93"/>
+							<TransitionLength radius="675" tLength="107"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4400" tLength="21"/>
+							<TransitionLength radius="2100" tLength="44"/>
+							<TransitionLength radius="1600" tLength="57"/>
+							<TransitionLength radius="1275" tLength="72"/>
+							<TransitionLength radius="1050" tLength="87"/>
+							<TransitionLength radius="900" tLength="102"/>
+							<TransitionLength radius="792" tLength="116"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4900" tLength="23"/>
+							<TransitionLength radius="2450" tLength="47"/>
+							<TransitionLength radius="2100" tLength="54"/>
+							<TransitionLength radius="1850" tLength="62"/>
+							<TransitionLength radius="1475" tLength="77"/>
+							<TransitionLength radius="1225" tLength="93"/>
+							<TransitionLength radius="1050" tLength="109"/>
+							<TransitionLength radius="918" tLength="124"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane rate of rotation 3.5% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="1"/>
+							<TransitionLength radius="13" tLength="4"/>
+							<TransitionLength radius="10" tLength="5"/>
+							<TransitionLength radius="8" tLength="6"/>
+							<TransitionLength radius="7" tLength="7"/>
+							<TransitionLength radius="6" tLength="8"/>
+							<TransitionLength radius="5" tLength="10"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="1"/>
+							<TransitionLength radius="23" tLength="5"/>
+							<TransitionLength radius="17" tLength="7"/>
+							<TransitionLength radius="14" tLength="8"/>
+							<TransitionLength radius="12" tLength="9"/>
+							<TransitionLength radius="10" tLength="11"/>
+							<TransitionLength radius="9" tLength="13"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="119" tLength="2"/>
+							<TransitionLength radius="36" tLength="6"/>
+							<TransitionLength radius="27" tLength="8"/>
+							<TransitionLength radius="22" tLength="10"/>
+							<TransitionLength radius="19" tLength="11"/>
+							<TransitionLength radius="16" tLength="14"/>
+							<TransitionLength radius="14" tLength="16"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="195" tLength="2"/>
+							<TransitionLength radius="52" tLength="7"/>
+							<TransitionLength radius="38" tLength="10"/>
+							<TransitionLength radius="31" tLength="12"/>
+							<TransitionLength radius="26" tLength="14"/>
+							<TransitionLength radius="22" tLength="17"/>
+							<TransitionLength radius="20" tLength="19"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="245" tLength="2"/>
+							<TransitionLength radius="72" tLength="8"/>
+							<TransitionLength radius="53" tLength="11"/>
+							<TransitionLength radius="43" tLength="14"/>
+							<TransitionLength radius="35" tLength="17"/>
+							<TransitionLength radius="30" tLength="20"/>
+							<TransitionLength radius="27" tLength="22"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="345" tLength="3"/>
+							<TransitionLength radius="92" tLength="10"/>
+							<TransitionLength radius="70" tLength="13"/>
+							<TransitionLength radius="56" tLength="16"/>
+							<TransitionLength radius="47" tLength="19"/>
+							<TransitionLength radius="40" tLength="22"/>
+							<TransitionLength radius="35" tLength="25"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="545" tLength="3"/>
+							<TransitionLength radius="145" tLength="12"/>
+							<TransitionLength radius="110" tLength="16"/>
+							<TransitionLength radius="87" tLength="20"/>
+							<TransitionLength radius="73" tLength="24"/>
+							<TransitionLength radius="62" tLength="28"/>
+							<TransitionLength radius="55" tLength="32"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="790" tLength="4"/>
+							<TransitionLength radius="220" tLength="14"/>
+							<TransitionLength radius="165" tLength="19"/>
+							<TransitionLength radius="135" tLength="23"/>
+							<TransitionLength radius="110" tLength="29"/>
+							<TransitionLength radius="95" tLength="33"/>
+							<TransitionLength radius="83" tLength="38"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1095" tLength="5"/>
+							<TransitionLength radius="310" tLength="17"/>
+							<TransitionLength radius="235" tLength="22"/>
+							<TransitionLength radius="190" tLength="28"/>
+							<TransitionLength radius="160" tLength="33"/>
+							<TransitionLength radius="135" tLength="39"/>
+							<TransitionLength radius="118" tLength="44"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="6"/>
+							<TransitionLength radius="465" tLength="19"/>
+							<TransitionLength radius="350" tLength="25"/>
+							<TransitionLength radius="280" tLength="32"/>
+							<TransitionLength radius="235" tLength="38"/>
+							<TransitionLength radius="200" tLength="44"/>
+							<TransitionLength radius="175" tLength="51"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1895" tLength="9"/>
+							<TransitionLength radius="750" tLength="22"/>
+							<TransitionLength radius="575" tLength="28"/>
+							<TransitionLength radius="455" tLength="36"/>
+							<TransitionLength radius="380" tLength="43"/>
+							<TransitionLength radius="325" tLength="50"/>
+							<TransitionLength radius="285" tLength="57"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2395" tLength="11"/>
+							<TransitionLength radius="1100" tLength="24"/>
+							<TransitionLength radius="825" tLength="32"/>
+							<TransitionLength radius="660" tLength="39"/>
+							<TransitionLength radius="550" tLength="47"/>
+							<TransitionLength radius="470" tLength="55"/>
+							<TransitionLength radius="410" tLength="63"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2900" tLength="13"/>
+							<TransitionLength radius="1450" tLength="26"/>
+							<TransitionLength radius="1075" tLength="35"/>
+							<TransitionLength radius="875" tLength="43"/>
+							<TransitionLength radius="725" tLength="52"/>
+							<TransitionLength radius="620" tLength="61"/>
+							<TransitionLength radius="542" tLength="70"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3600" tLength="14"/>
+							<TransitionLength radius="1800" tLength="29"/>
+							<TransitionLength radius="1350" tLength="38"/>
+							<TransitionLength radius="1075" tLength="48"/>
+							<TransitionLength radius="900" tLength="57"/>
+							<TransitionLength radius="775" tLength="66"/>
+							<TransitionLength radius="675" tLength="76"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4400" tLength="15"/>
+							<TransitionLength radius="2100" tLength="31"/>
+							<TransitionLength radius="1600" tLength="41"/>
+							<TransitionLength radius="1275" tLength="51"/>
+							<TransitionLength radius="1050" tLength="62"/>
+							<TransitionLength radius="900" tLength="73"/>
+							<TransitionLength radius="792" tLength="83"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4900" tLength="17"/>
+							<TransitionLength radius="2450" tLength="33"/>
+							<TransitionLength radius="2100" tLength="39"/>
+							<TransitionLength radius="1850" tLength="44"/>
+							<TransitionLength radius="1475" tLength="55"/>
+							<TransitionLength radius="1225" tLength="67"/>
+							<TransitionLength radius="1050" tLength="78"/>
+							<TransitionLength radius="918" tLength="89"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="2 Lanes"><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="25"/>
+							<TransitionLength radius="220" tLength="25"/>
+							<TransitionLength radius="200" tLength="27"/>
+							<TransitionLength radius="150" tLength="36"/>
+							<TransitionLength radius="140" tLength="39"/>
+							<TransitionLength radius="130" tLength="42"/>
+							<TransitionLength radius="120" tLength="46"/>
+							<TransitionLength radius="110" tLength="50"/>
+							<TransitionLength radius="100" tLength="55"/>
+							<TransitionLength radius="90" tLength="61"/>
+							<TransitionLength radius="85" tLength="64"/>
+							<TransitionLength radius="82" tLength="67"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="25"/>
+							<TransitionLength radius="310" tLength="25"/>
+							<TransitionLength radius="250" tLength="37"/>
+							<TransitionLength radius="200" tLength="46"/>
+							<TransitionLength radius="150" tLength="61"/>
+							<TransitionLength radius="140" tLength="66"/>
+							<TransitionLength radius="130" tLength="71"/>
+							<TransitionLength radius="125" tLength="73"/>
+							<TransitionLength radius="120" tLength="76"/>
+							<TransitionLength radius="118" tLength="78"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1200" tLength="33"/>
+							<TransitionLength radius="465" tLength="33"/>
+							<TransitionLength radius="400" tLength="39"/>
+							<TransitionLength radius="350" tLength="44"/>
+							<TransitionLength radius="300" tLength="52"/>
+							<TransitionLength radius="250" tLength="62"/>
+							<TransitionLength radius="200" tLength="78"/>
+							<TransitionLength radius="190" tLength="82"/>
+							<TransitionLength radius="185" tLength="84"/>
+							<TransitionLength radius="180" tLength="86"/>
+							<TransitionLength radius="175" tLength="89"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1950" tLength="38"/>
+							<TransitionLength radius="750" tLength="38"/>
+							<TransitionLength radius="700" tLength="41"/>
+							<TransitionLength radius="600" tLength="48"/>
+							<TransitionLength radius="550" tLength="52"/>
+							<TransitionLength radius="500" tLength="57"/>
+							<TransitionLength radius="450" tLength="63"/>
+							<TransitionLength radius="400" tLength="71"/>
+							<TransitionLength radius="350" tLength="81"/>
+							<TransitionLength radius="300" tLength="95"/>
+							<TransitionLength radius="285" tLength="100"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="42"/>
+							<TransitionLength radius="1090" tLength="42"/>
+							<TransitionLength radius="900" tLength="51"/>
+							<TransitionLength radius="800" tLength="57"/>
+							<TransitionLength radius="700" tLength="65"/>
+							<TransitionLength radius="600" tLength="76"/>
+							<TransitionLength radius="550" tLength="83"/>
+							<TransitionLength radius="500" tLength="91"/>
+							<TransitionLength radius="450" tLength="108"/>
+							<TransitionLength radius="410" tLength="111"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="46"/>
+							<TransitionLength radius="1445" tLength="46"/>
+							<TransitionLength radius="1200" tLength="55"/>
+							<TransitionLength radius="900" tLength="73"/>
+							<TransitionLength radius="800" tLength="83"/>
+							<TransitionLength radius="750" tLength="88"/>
+							<TransitionLength radius="700" tLength="94"/>
+							<TransitionLength radius="650" tLength="102"/>
+							<TransitionLength radius="600" tLength="110"/>
+							<TransitionLength radius="550" tLength="120"/>
+							<TransitionLength radius="541" tLength="122"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="3 Lanes"><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="32"/>
+							<TransitionLength radius="220" tLength="32"/>
+							<TransitionLength radius="200" tLength="35"/>
+							<TransitionLength radius="150" tLength="47"/>
+							<TransitionLength radius="140" tLength="50"/>
+							<TransitionLength radius="130" tLength="54"/>
+							<TransitionLength radius="120" tLength="58"/>
+							<TransitionLength radius="110" tLength="64"/>
+							<TransitionLength radius="100" tLength="70"/>
+							<TransitionLength radius="90" tLength="78"/>
+							<TransitionLength radius="85" tLength="83"/>
+							<TransitionLength radius="82" tLength="86"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="35"/>
+							<TransitionLength radius="310" tLength="35"/>
+							<TransitionLength radius="250" tLength="44"/>
+							<TransitionLength radius="200" tLength="55"/>
+							<TransitionLength radius="150" tLength="73"/>
+							<TransitionLength radius="140" tLength="78"/>
+							<TransitionLength radius="130" tLength="84"/>
+							<TransitionLength radius="125" tLength="88"/>
+							<TransitionLength radius="120" tLength="91"/>
+							<TransitionLength radius="118" tLength="93"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1200" tLength="38"/>
+							<TransitionLength radius="465" tLength="38"/>
+							<TransitionLength radius="400" tLength="44"/>
+							<TransitionLength radius="350" tLength="50"/>
+							<TransitionLength radius="300" tLength="59"/>
+							<TransitionLength radius="250" tLength="71"/>
+							<TransitionLength radius="200" tLength="88"/>
+							<TransitionLength radius="190" tLength="93"/>
+							<TransitionLength radius="185" tLength="95"/>
+							<TransitionLength radius="180" tLength="98"/>
+							<TransitionLength radius="175" tLength="101"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1950" tLength="42"/>
+							<TransitionLength radius="750" tLength="42"/>
+							<TransitionLength radius="700" tLength="45"/>
+							<TransitionLength radius="600" tLength="52"/>
+							<TransitionLength radius="550" tLength="57"/>
+							<TransitionLength radius="500" tLength="62"/>
+							<TransitionLength radius="450" tLength="59"/>
+							<TransitionLength radius="400" tLength="78"/>
+							<TransitionLength radius="350" tLength="89"/>
+							<TransitionLength radius="300" tLength="104"/>
+							<TransitionLength radius="285" tLength="109"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="44"/>
+							<TransitionLength radius="1090" tLength="44"/>
+							<TransitionLength radius="900" tLength="53"/>
+							<TransitionLength radius="800" tLength="60"/>
+							<TransitionLength radius="700" tLength="69"/>
+							<TransitionLength radius="600" tLength="80"/>
+							<TransitionLength radius="550" tLength="87"/>
+							<TransitionLength radius="500" tLength="96"/>
+							<TransitionLength radius="450" tLength="107"/>
+							<TransitionLength radius="410" tLength="117"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="47"/>
+							<TransitionLength radius="1445" tLength="47"/>
+							<TransitionLength radius="1200" tLength="57"/>
+							<TransitionLength radius="900" tLength="76"/>
+							<TransitionLength radius="800" tLength="85"/>
+							<TransitionLength radius="750" tLength="91"/>
+							<TransitionLength radius="700" tLength="97"/>
+							<TransitionLength radius="650" tLength="105"/>
+							<TransitionLength radius="600" tLength="113"/>
+							<TransitionLength radius="550" tLength="124"/>
+							<TransitionLength radius="541" tLength="126"/>
+						</TransitionLengthDesignSpeed>
+						</TransitionLengthTable>
+						</TransitionLengthTables>
+						</SuperelevationTable>
+						<SuperelevationTable name="TRANSIT NZ 10%"><SuperelevationDesignSpeed speed="15"><SuperelevationRate radius="50" eRate="NC"/>
+					<SuperelevationRate radius="49" eRate="3"/>
+					<SuperelevationRate radius="13" eRate="3"/>
+					<SuperelevationRate radius="10" eRate="4"/>
+					<SuperelevationRate radius="7" eRate="6"/>
+					<SuperelevationRate radius="5" eRate="8"/>
+					<SuperelevationRate radius="4" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="20"><SuperelevationRate radius="90" eRate="NC"/>
+					<SuperelevationRate radius="89" eRate="3"/>
+					<SuperelevationRate radius="23" eRate="3"/>
+					<SuperelevationRate radius="20" eRate="3"/>
+					<SuperelevationRate radius="18" eRate="4"/>
+					<SuperelevationRate radius="15" eRate="5"/>
+					<SuperelevationRate radius="12" eRate="6"/>
+					<SuperelevationRate radius="10" eRate="7"/>
+					<SuperelevationRate radius="7" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="25"><SuperelevationRate radius="120" eRate="NC"/>
+					<SuperelevationRate radius="36" eRate="3"/>
+					<SuperelevationRate radius="30" eRate="4"/>
+					<SuperelevationRate radius="25" eRate="4"/>
+					<SuperelevationRate radius="20" eRate="5"/>
+					<SuperelevationRate radius="15" eRate="7"/>
+					<SuperelevationRate radius="11" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="30"><SuperelevationRate radius="200" eRate="NC"/>
+					<SuperelevationRate radius="199" eRate="3"/>
+					<SuperelevationRate radius="52" eRate="3"/>
+					<SuperelevationRate radius="40" eRate="4"/>
+					<SuperelevationRate radius="30" eRate="5"/>
+					<SuperelevationRate radius="25" eRate="6"/>
+					<SuperelevationRate radius="16" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="35"><SuperelevationRate radius="250" eRate="NC"/>
+					<SuperelevationRate radius="249" eRate="3"/>
+					<SuperelevationRate radius="71" eRate="3"/>
+					<SuperelevationRate radius="50" eRate="4"/>
+					<SuperelevationRate radius="40" eRate="5"/>
+					<SuperelevationRate radius="30" eRate="7"/>
+					<SuperelevationRate radius="21" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="40"><SuperelevationRate radius="350" eRate="NC"/>
+					<SuperelevationRate radius="349" eRate="3"/>
+					<SuperelevationRate radius="92" eRate="3"/>
+					<SuperelevationRate radius="80" eRate="3"/>
+					<SuperelevationRate radius="60" eRate="5"/>
+					<SuperelevationRate radius="50" eRate="6"/>
+					<SuperelevationRate radius="40" eRate="7"/>
+					<SuperelevationRate radius="28" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="50"><SuperelevationRate radius="550" eRate="NC"/>
+					<SuperelevationRate radius="549" eRate="3"/>
+					<SuperelevationRate radius="145" eRate="3"/>
+					<SuperelevationRate radius="100" eRate="4"/>
+					<SuperelevationRate radius="75" eRate="6"/>
+					<SuperelevationRate radius="50" eRate="9"/>
+					<SuperelevationRate radius="45" eRate="10"/>
+					<SuperelevationRate radius="44" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="60"><SuperelevationRate radius="800" eRate="NC"/>
+					<SuperelevationRate radius="799" eRate="3"/>
+					<SuperelevationRate radius="220" eRate="3"/>
+					<SuperelevationRate radius="175" eRate="4"/>
+					<SuperelevationRate radius="150" eRate="4"/>
+					<SuperelevationRate radius="120" eRate="6"/>
+					<SuperelevationRate radius="100" eRate="7"/>
+					<SuperelevationRate radius="70" eRate="9"/>
+					<SuperelevationRate radius="66" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="70"><SuperelevationRate radius="1100" eRate="NC"/>
+					<SuperelevationRate radius="1099" eRate="3"/>
+					<SuperelevationRate radius="310" eRate="3"/>
+					<SuperelevationRate radius="200" eRate="5"/>
+					<SuperelevationRate radius="175" eRate="5"/>
+					<SuperelevationRate radius="140" eRate="7"/>
+					<SuperelevationRate radius="120" eRate="8"/>
+					<SuperelevationRate radius="110" eRate="9"/>
+					<SuperelevationRate radius="100" eRate="9"/>
+					<SuperelevationRate radius="94" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="80"><SuperelevationRate radius="1500" eRate="NC"/>
+					<SuperelevationRate radius="1495" eRate="3"/>
+					<SuperelevationRate radius="460" eRate="3"/>
+					<SuperelevationRate radius="300" eRate="5"/>
+					<SuperelevationRate radius="250" eRate="6"/>
+					<SuperelevationRate radius="225" eRate="6"/>
+					<SuperelevationRate radius="200" eRate="7"/>
+					<SuperelevationRate radius="175" eRate="8"/>
+					<SuperelevationRate radius="150" eRate="9"/>
+					<SuperelevationRate radius="140" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="90"><SuperelevationRate radius="1900" eRate="NC"/>
+					<SuperelevationRate radius="1899" eRate="3"/>
+					<SuperelevationRate radius="750" eRate="3"/>
+					<SuperelevationRate radius="600" eRate="4"/>
+					<SuperelevationRate radius="500" eRate="5"/>
+					<SuperelevationRate radius="400" eRate="6"/>
+					<SuperelevationRate radius="330" eRate="7"/>
+					<SuperelevationRate radius="285" eRate="8"/>
+					<SuperelevationRate radius="250" eRate="9"/>
+					<SuperelevationRate radius="228" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="100"><SuperelevationRate radius="2400" eRate="NC"/>
+					<SuperelevationRate radius="2399" eRate="3"/>
+					<SuperelevationRate radius="1100" eRate="3"/>
+					<SuperelevationRate radius="950" eRate="3"/>
+					<SuperelevationRate radius="800" eRate="4"/>
+					<SuperelevationRate radius="600" eRate="5"/>
+					<SuperelevationRate radius="480" eRate="7"/>
+					<SuperelevationRate radius="410" eRate="8"/>
+					<SuperelevationRate radius="350" eRate="9"/>
+					<SuperelevationRate radius="328" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="110"><SuperelevationRate radius="3000" eRate="NC"/>
+					<SuperelevationRate radius="2999" eRate="3"/>
+					<SuperelevationRate radius="1450" eRate="3"/>
+					<SuperelevationRate radius="1050" eRate="4"/>
+					<SuperelevationRate radius="875" eRate="5"/>
+					<SuperelevationRate radius="725" eRate="6"/>
+					<SuperelevationRate radius="620" eRate="7"/>
+					<SuperelevationRate radius="525" eRate="8"/>
+					<SuperelevationRate radius="450" eRate="10"/>
+					<SuperelevationRate radius="434" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="120"><SuperelevationRate radius="3700" eRate="NC"/>
+					<SuperelevationRate radius="3699" eRate="3"/>
+					<SuperelevationRate radius="1800" eRate="3"/>
+					<SuperelevationRate radius="1350" eRate="4"/>
+					<SuperelevationRate radius="1075" eRate="5"/>
+					<SuperelevationRate radius="900" eRate="6"/>
+					<SuperelevationRate radius="775" eRate="7"/>
+					<SuperelevationRate radius="675" eRate="8"/>
+					<SuperelevationRate radius="600" eRate="9"/>
+					<SuperelevationRate radius="540" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="130"><SuperelevationRate radius="4500" eRate="NC"/>
+					<SuperelevationRate radius="4499" eRate="3"/>
+					<SuperelevationRate radius="2100" eRate="3"/>
+					<SuperelevationRate radius="1600" eRate="4"/>
+					<SuperelevationRate radius="1275" eRate="5"/>
+					<SuperelevationRate radius="1050" eRate="6"/>
+					<SuperelevationRate radius="900" eRate="7"/>
+					<SuperelevationRate radius="790" eRate="8"/>
+					<SuperelevationRate radius="700" eRate="9"/>
+					<SuperelevationRate radius="633" eRate="10"/>
+				</SuperelevationDesignSpeed><SuperelevationDesignSpeed speed="140"><SuperelevationRate radius="5000" eRate="NC"/>
+					<SuperelevationRate radius="4999" eRate="3"/>
+					<SuperelevationRate radius="2450" eRate="3"/>
+					<SuperelevationRate radius="1850" eRate="4"/>
+					<SuperelevationRate radius="1475" eRate="5"/>
+					<SuperelevationRate radius="1225" eRate="6"/>
+					<SuperelevationRate radius="1050" eRate="7"/>
+					<SuperelevationRate radius="920" eRate="8"/>
+					<SuperelevationRate radius="820" eRate="9"/>
+					<SuperelevationRate radius="735" eRate="10"/>
+				</SuperelevationDesignSpeed>
+				<TransitionLengthTables>
+				<TransitionLengthTable name="1 Lane rate of rotation 2% per sec">
+				<TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="2"/>
+							<TransitionLength radius="13" tLength="6"/>
+							<TransitionLength radius="10" tLength="8"/>
+							<TransitionLength radius="7" tLength="12"/>
+							<TransitionLength radius="5" tLength="16"/>
+							<TransitionLength radius="4" tLength="21"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="2"/>
+							<TransitionLength radius="23" tLength="8"/>
+							<TransitionLength radius="20" tLength="10"/>
+							<TransitionLength radius="18" tLength="11"/>
+							<TransitionLength radius="15" tLength="13"/>
+							<TransitionLength radius="12" tLength="16"/>
+							<TransitionLength radius="10" tLength="19"/>
+							<TransitionLength radius="7" tLength="28"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="36" tLength="11"/>
+							<TransitionLength radius="30" tLength="13"/>
+							<TransitionLength radius="25" tLength="15"/>
+							<TransitionLength radius="20" tLength="19"/>
+							<TransitionLength radius="15" tLength="25"/>
+							<TransitionLength radius="11" tLength="35"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="199" tLength="3"/>
+							<TransitionLength radius="52" tLength="13"/>
+							<TransitionLength radius="40" tLength="16"/>
+							<TransitionLength radius="30" tLength="22"/>
+							<TransitionLength radius="25" tLength="26"/>
+							<TransitionLength radius="16" tLength="42"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="249" tLength="4"/>
+							<TransitionLength radius="71" tLength="15"/>
+							<TransitionLength radius="50" tLength="21"/>
+							<TransitionLength radius="40" tLength="26"/>
+							<TransitionLength radius="30" tLength="35"/>
+							<TransitionLength radius="21" tLength="49"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="349" tLength="4"/>
+							<TransitionLength radius="92" tLength="17"/>
+							<TransitionLength radius="80" tLength="19"/>
+							<TransitionLength radius="60" tLength="26"/>
+							<TransitionLength radius="50" tLength="31"/>
+							<TransitionLength radius="40" tLength="39"/>
+							<TransitionLength radius="28" tLength="56"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="549" tLength="6"/>
+							<TransitionLength radius="145" tLength="21"/>
+							<TransitionLength radius="100" tLength="30"/>
+							<TransitionLength radius="75" tLength="40"/>
+							<TransitionLength radius="50" tLength="61"/>
+							<TransitionLength radius="45" tLength="67"/>
+							<TransitionLength radius="44" tLength="69"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="799" tLength="7"/>
+							<TransitionLength radius="220" tLength="25"/>
+							<TransitionLength radius="175" tLength="31"/>
+							<TransitionLength radius="150" tLength="37"/>
+							<TransitionLength radius="120" tLength="46"/>
+							<TransitionLength radius="100" tLength="55"/>
+							<TransitionLength radius="70" tLength="79"/>
+							<TransitionLength radius="66" tLength="83"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1099" tLength="8"/>
+							<TransitionLength radius="310" tLength="30"/>
+							<TransitionLength radius="200" tLength="46"/>
+							<TransitionLength radius="175" tLength="52"/>
+							<TransitionLength radius="140" tLength="65"/>
+							<TransitionLength radius="120" tLength="76"/>
+							<TransitionLength radius="110" tLength="83"/>
+							<TransitionLength radius="100" tLength="92"/>
+							<TransitionLength radius="94" tLength="97"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="10"/>
+							<TransitionLength radius="460" tLength="34"/>
+							<TransitionLength radius="300" tLength="52"/>
+							<TransitionLength radius="250" tLength="62"/>
+							<TransitionLength radius="225" tLength="69"/>
+							<TransitionLength radius="200" tLength="78"/>
+							<TransitionLength radius="175" tLength="89"/>
+							<TransitionLength radius="150" tLength="104"/>
+							<TransitionLength radius="140" tLength="111"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1899" tLength="15"/>
+							<TransitionLength radius="750" tLength="38"/>
+							<TransitionLength radius="600" tLength="47"/>
+							<TransitionLength radius="500" tLength="57"/>
+							<TransitionLength radius="400" tLength="71"/>
+							<TransitionLength radius="330" tLength="86"/>
+							<TransitionLength radius="285" tLength="100"/>
+							<TransitionLength radius="250" tLength="114"/>
+							<TransitionLength radius="228" tLength="125"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2399" tLength="19"/>
+							<TransitionLength radius="1100" tLength="41"/>
+							<TransitionLength radius="950" tLength="48"/>
+							<TransitionLength radius="800" tLength="57"/>
+							<TransitionLength radius="600" tLength="76"/>
+							<TransitionLength radius="480" tLength="95"/>
+							<TransitionLength radius="410" tLength="111"/>
+							<TransitionLength radius="350" tLength="130"/>
+							<TransitionLength radius="328" tLength="139"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2999" tLength="22"/>
+							<TransitionLength radius="1450" tLength="46"/>
+							<TransitionLength radius="1050" tLength="63"/>
+							<TransitionLength radius="875" tLength="76"/>
+							<TransitionLength radius="725" tLength="91"/>
+							<TransitionLength radius="620" tLength="107"/>
+							<TransitionLength radius="525" tLength="126"/>
+							<TransitionLength radius="450" tLength="147"/>
+							<TransitionLength radius="434" tLength="153"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3699" tLength="24"/>
+							<TransitionLength radius="1800" tLength="50"/>
+							<TransitionLength radius="1350" tLength="67"/>
+							<TransitionLength radius="1075" tLength="84"/>
+							<TransitionLength radius="900" tLength="100"/>
+							<TransitionLength radius="775" tLength="116"/>
+							<TransitionLength radius="675" tLength="133"/>
+							<TransitionLength radius="600" tLength="150"/>
+							<TransitionLength radius="540" tLength="167"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4499" tLength="25"/>
+							<TransitionLength radius="2100" tLength="54"/>
+							<TransitionLength radius="1600" tLength="71"/>
+							<TransitionLength radius="1275" tLength="90"/>
+							<TransitionLength radius="1050" tLength="109"/>
+							<TransitionLength radius="900" tLength="127"/>
+							<TransitionLength radius="790" tLength="145"/>
+							<TransitionLength radius="700" tLength="163"/>
+							<TransitionLength radius="633" tLength="181"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4999" tLength="29"/>
+							<TransitionLength radius="2450" tLength="58"/>
+							<TransitionLength radius="1850" tLength="77"/>
+							<TransitionLength radius="1475" tLength="97"/>
+							<TransitionLength radius="1225" tLength="117"/>
+							<TransitionLength radius="1050" tLength="136"/>
+							<TransitionLength radius="920" tLength="155"/>
+							<TransitionLength radius="820" tLength="174"/>
+							<TransitionLength radius="735" tLength="194"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane rate of rotation 2.5% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="1"/>
+							<TransitionLength radius="13" tLength="5"/>
+							<TransitionLength radius="10" tLength="7"/>
+							<TransitionLength radius="7" tLength="9"/>
+							<TransitionLength radius="5" tLength="13"/>
+							<TransitionLength radius="4" tLength="17"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="2"/>
+							<TransitionLength radius="23" tLength="7"/>
+							<TransitionLength radius="20" tLength="8"/>
+							<TransitionLength radius="18" tLength="9"/>
+							<TransitionLength radius="15" tLength="10"/>
+							<TransitionLength radius="12" tLength="13"/>
+							<TransitionLength radius="10" tLength="16"/>
+							<TransitionLength radius="7" tLength="22"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="36" tLength="8"/>
+							<TransitionLength radius="30" tLength="10"/>
+							<TransitionLength radius="25" tLength="12"/>
+							<TransitionLength radius="20" tLength="15"/>
+							<TransitionLength radius="15" tLength="20"/>
+							<TransitionLength radius="11" tLength="28"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="199" tLength="3"/>
+							<TransitionLength radius="52" tLength="10"/>
+							<TransitionLength radius="40" tLength="13"/>
+							<TransitionLength radius="30" tLength="17"/>
+							<TransitionLength radius="25" tLength="21"/>
+							<TransitionLength radius="16" tLength="33"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="249" tLength="3"/>
+							<TransitionLength radius="71" tLength="12"/>
+							<TransitionLength radius="50" tLength="17"/>
+							<TransitionLength radius="40" tLength="21"/>
+							<TransitionLength radius="30" tLength="28"/>
+							<TransitionLength radius="21" tLength="39"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="349" tLength="4"/>
+							<TransitionLength radius="92" tLength="14"/>
+							<TransitionLength radius="80" tLength="16"/>
+							<TransitionLength radius="60" tLength="21"/>
+							<TransitionLength radius="50" tLength="25"/>
+							<TransitionLength radius="40" tLength="31"/>
+							<TransitionLength radius="28" tLength="44"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="549" tLength="4"/>
+							<TransitionLength radius="145" tLength="17"/>
+							<TransitionLength radius="100" tLength="24"/>
+							<TransitionLength radius="75" tLength="32"/>
+							<TransitionLength radius="50" tLength="49"/>
+							<TransitionLength radius="45" tLength="54"/>
+							<TransitionLength radius="44" tLength="56"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="799" tLength="6"/>
+							<TransitionLength radius="220" tLength="20"/>
+							<TransitionLength radius="175" tLength="25"/>
+							<TransitionLength radius="150" tLength="29"/>
+							<TransitionLength radius="120" tLength="37"/>
+							<TransitionLength radius="100" tLength="44"/>
+							<TransitionLength radius="70" tLength="63"/>
+							<TransitionLength radius="66" tLength="67"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1099" tLength="7"/>
+							<TransitionLength radius="310" tLength="24"/>
+							<TransitionLength radius="200" tLength="37"/>
+							<TransitionLength radius="175" tLength="42"/>
+							<TransitionLength radius="140" tLength="52"/>
+							<TransitionLength radius="120" tLength="61"/>
+							<TransitionLength radius="110" tLength="67"/>
+							<TransitionLength radius="100" tLength="73"/>
+							<TransitionLength radius="94" tLength="78"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="8"/>
+							<TransitionLength radius="460" tLength="27"/>
+							<TransitionLength radius="300" tLength="42"/>
+							<TransitionLength radius="250" tLength="50"/>
+							<TransitionLength radius="225" tLength="55"/>
+							<TransitionLength radius="200" tLength="62"/>
+							<TransitionLength radius="175" tLength="71"/>
+							<TransitionLength radius="150" tLength="83"/>
+							<TransitionLength radius="140" tLength="89"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1899" tLength="12"/>
+							<TransitionLength radius="750" tLength="30"/>
+							<TransitionLength radius="600" tLength="38"/>
+							<TransitionLength radius="500" tLength="46"/>
+							<TransitionLength radius="400" tLength="57"/>
+							<TransitionLength radius="330" tLength="69"/>
+							<TransitionLength radius="285" tLength="80"/>
+							<TransitionLength radius="250" tLength="91"/>
+							<TransitionLength radius="228" tLength="100"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2399" tLength="15"/>
+							<TransitionLength radius="1100" tLength="33"/>
+							<TransitionLength radius="950" tLength="38"/>
+							<TransitionLength radius="800" tLength="46"/>
+							<TransitionLength radius="600" tLength="61"/>
+							<TransitionLength radius="480" tLength="76"/>
+							<TransitionLength radius="410" tLength="89"/>
+							<TransitionLength radius="350" tLength="104"/>
+							<TransitionLength radius="328" tLength="111"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2999" tLength="18"/>
+							<TransitionLength radius="1450" tLength="37"/>
+							<TransitionLength radius="1050" tLength="50"/>
+							<TransitionLength radius="875" tLength="61"/>
+							<TransitionLength radius="725" tLength="73"/>
+							<TransitionLength radius="620" tLength="85"/>
+							<TransitionLength radius="525" tLength="101"/>
+							<TransitionLength radius="450" tLength="118"/>
+							<TransitionLength radius="434" tLength="122"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3699" tLength="19"/>
+							<TransitionLength radius="1800" tLength="40"/>
+							<TransitionLength radius="1350" tLength="53"/>
+							<TransitionLength radius="1075" tLength="67"/>
+							<TransitionLength radius="900" tLength="80"/>
+							<TransitionLength radius="775" tLength="93"/>
+							<TransitionLength radius="675" tLength="107"/>
+							<TransitionLength radius="600" tLength="120"/>
+							<TransitionLength radius="540" tLength="133"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4499" tLength="20"/>
+							<TransitionLength radius="2100" tLength="44"/>
+							<TransitionLength radius="1600" tLength="57"/>
+							<TransitionLength radius="1275" tLength="72"/>
+							<TransitionLength radius="1050" tLength="87"/>
+							<TransitionLength radius="900" tLength="102"/>
+							<TransitionLength radius="790" tLength="116"/>
+							<TransitionLength radius="700" tLength="131"/>
+							<TransitionLength radius="633" tLength="144"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4999" tLength="23"/>
+							<TransitionLength radius="2450" tLength="47"/>
+							<TransitionLength radius="1850" tLength="62"/>
+							<TransitionLength radius="1475" tLength="77"/>
+							<TransitionLength radius="1225" tLength="93"/>
+							<TransitionLength radius="1050" tLength="109"/>
+							<TransitionLength radius="920" tLength="124"/>
+							<TransitionLength radius="820" tLength="139"/>
+							<TransitionLength radius="735" tLength="156"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="1 Lane rate of rotation 3.5% per sec"><TransitionLengthDesignSpeed speed="15"><TransitionLength radius="50" tLength="0"/>
+							<TransitionLength radius="49" tLength="1"/>
+							<TransitionLength radius="13" tLength="4"/>
+							<TransitionLength radius="10" tLength="5"/>
+							<TransitionLength radius="7" tLength="7"/>
+							<TransitionLength radius="5" tLength="9"/>
+							<TransitionLength radius="4" tLength="12"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="20"><TransitionLength radius="90" tLength="0"/>
+							<TransitionLength radius="89" tLength="1"/>
+							<TransitionLength radius="23" tLength="5"/>
+							<TransitionLength radius="20" tLength="6"/>
+							<TransitionLength radius="18" tLength="6"/>
+							<TransitionLength radius="15" tLength="7"/>
+							<TransitionLength radius="12" tLength="9"/>
+							<TransitionLength radius="10" tLength="11"/>
+							<TransitionLength radius="7" tLength="16"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="25"><TransitionLength radius="120" tLength="0"/>
+							<TransitionLength radius="36" tLength="6"/>
+							<TransitionLength radius="30" tLength="7"/>
+							<TransitionLength radius="25" tLength="9"/>
+							<TransitionLength radius="20" tLength="11"/>
+							<TransitionLength radius="15" tLength="14"/>
+							<TransitionLength radius="11" tLength="20"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="30"><TransitionLength radius="200" tLength="0"/>
+							<TransitionLength radius="199" tLength="2"/>
+							<TransitionLength radius="52" tLength="7"/>
+							<TransitionLength radius="40" tLength="9"/>
+							<TransitionLength radius="30" tLength="12"/>
+							<TransitionLength radius="25" tLength="15"/>
+							<TransitionLength radius="16" tLength="24"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="35"><TransitionLength radius="250" tLength="0"/>
+							<TransitionLength radius="249" tLength="2"/>
+							<TransitionLength radius="71" tLength="8"/>
+							<TransitionLength radius="50" tLength="12"/>
+							<TransitionLength radius="40" tLength="15"/>
+							<TransitionLength radius="30" tLength="20"/>
+							<TransitionLength radius="21" tLength="28"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="40"><TransitionLength radius="350" tLength="0"/>
+							<TransitionLength radius="349" tLength="3"/>
+							<TransitionLength radius="92" tLength="10"/>
+							<TransitionLength radius="80" tLength="11"/>
+							<TransitionLength radius="60" tLength="15"/>
+							<TransitionLength radius="50" tLength="18"/>
+							<TransitionLength radius="40" tLength="22"/>
+							<TransitionLength radius="28" tLength="32"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="50"><TransitionLength radius="550" tLength="0"/>
+							<TransitionLength radius="549" tLength="3"/>
+							<TransitionLength radius="145" tLength="12"/>
+							<TransitionLength radius="100" tLength="17"/>
+							<TransitionLength radius="75" tLength="23"/>
+							<TransitionLength radius="50" tLength="35"/>
+							<TransitionLength radius="45" tLength="39"/>
+							<TransitionLength radius="44" tLength="40"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="0"/>
+							<TransitionLength radius="799" tLength="4"/>
+							<TransitionLength radius="220" tLength="14"/>
+							<TransitionLength radius="175" tLength="18"/>
+							<TransitionLength radius="150" tLength="21"/>
+							<TransitionLength radius="120" tLength="26"/>
+							<TransitionLength radius="100" tLength="31"/>
+							<TransitionLength radius="70" tLength="45"/>
+							<TransitionLength radius="66" tLength="48"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="0"/>
+							<TransitionLength radius="1099" tLength="5"/>
+							<TransitionLength radius="310" tLength="17"/>
+							<TransitionLength radius="200" tLength="26"/>
+							<TransitionLength radius="175" tLength="30"/>
+							<TransitionLength radius="140" tLength="37"/>
+							<TransitionLength radius="120" tLength="44"/>
+							<TransitionLength radius="110" tLength="48"/>
+							<TransitionLength radius="100" tLength="52"/>
+							<TransitionLength radius="94" tLength="56"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1500" tLength="0"/>
+							<TransitionLength radius="1495" tLength="6"/>
+							<TransitionLength radius="460" tLength="19"/>
+							<TransitionLength radius="300" tLength="30"/>
+							<TransitionLength radius="250" tLength="36"/>
+							<TransitionLength radius="225" tLength="40"/>
+							<TransitionLength radius="200" tLength="44"/>
+							<TransitionLength radius="175" tLength="51"/>
+							<TransitionLength radius="150" tLength="59"/>
+							<TransitionLength radius="140" tLength="63"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="0"/>
+							<TransitionLength radius="1899" tLength="9"/>
+							<TransitionLength radius="750" tLength="22"/>
+							<TransitionLength radius="600" tLength="27"/>
+							<TransitionLength radius="500" tLength="33"/>
+							<TransitionLength radius="400" tLength="41"/>
+							<TransitionLength radius="330" tLength="49"/>
+							<TransitionLength radius="285" tLength="57"/>
+							<TransitionLength radius="250" tLength="65"/>
+							<TransitionLength radius="228" tLength="71"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="0"/>
+							<TransitionLength radius="2399" tLength="11"/>
+							<TransitionLength radius="1100" tLength="24"/>
+							<TransitionLength radius="950" tLength="27"/>
+							<TransitionLength radius="800" tLength="33"/>
+							<TransitionLength radius="600" tLength="43"/>
+							<TransitionLength radius="480" tLength="54"/>
+							<TransitionLength radius="410" tLength="64"/>
+							<TransitionLength radius="350" tLength="74"/>
+							<TransitionLength radius="328" tLength="79"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="0"/>
+							<TransitionLength radius="2999" tLength="13"/>
+							<TransitionLength radius="1450" tLength="26"/>
+							<TransitionLength radius="1050" tLength="36"/>
+							<TransitionLength radius="875" tLength="43"/>
+							<TransitionLength radius="725" tLength="52"/>
+							<TransitionLength radius="620" tLength="61"/>
+							<TransitionLength radius="525" tLength="72"/>
+							<TransitionLength radius="450" tLength="84"/>
+							<TransitionLength radius="434" tLength="87"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="0"/>
+							<TransitionLength radius="3699" tLength="14"/>
+							<TransitionLength radius="1800" tLength="29"/>
+							<TransitionLength radius="1350" tLength="38"/>
+							<TransitionLength radius="1075" tLength="48"/>
+							<TransitionLength radius="900" tLength="57"/>
+							<TransitionLength radius="775" tLength="66"/>
+							<TransitionLength radius="675" tLength="76"/>
+							<TransitionLength radius="600" tLength="86"/>
+							<TransitionLength radius="540" tLength="95"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="0"/>
+							<TransitionLength radius="4499" tLength="15"/>
+							<TransitionLength radius="2100" tLength="31"/>
+							<TransitionLength radius="1600" tLength="41"/>
+							<TransitionLength radius="1275" tLength="51"/>
+							<TransitionLength radius="1050" tLength="62"/>
+							<TransitionLength radius="900" tLength="73"/>
+							<TransitionLength radius="790" tLength="83"/>
+							<TransitionLength radius="700" tLength="93"/>
+							<TransitionLength radius="633" tLength="103"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="140"><TransitionLength radius="5000" tLength="0"/>
+							<TransitionLength radius="4999" tLength="16"/>
+							<TransitionLength radius="2450" tLength="33"/>
+							<TransitionLength radius="1850" tLength="44"/>
+							<TransitionLength radius="1475" tLength="55"/>
+							<TransitionLength radius="1225" tLength="67"/>
+							<TransitionLength radius="1050" tLength="78"/>
+							<TransitionLength radius="920" tLength="89"/>
+							<TransitionLength radius="820" tLength="100"/>
+							<TransitionLength radius="735" tLength="111"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="2 Lanes"><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="21"/>
+							<TransitionLength radius="220" tLength="21"/>
+							<TransitionLength radius="200" tLength="23"/>
+							<TransitionLength radius="150" tLength="38"/>
+							<TransitionLength radius="140" tLength="33"/>
+							<TransitionLength radius="120" tLength="39"/>
+							<TransitionLength radius="100" tLength="47"/>
+							<TransitionLength radius="90" tLength="52"/>
+							<TransitionLength radius="80" tLength="58"/>
+							<TransitionLength radius="70" tLength="67"/>
+							<TransitionLength radius="66" tLength="67"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="25"/>
+							<TransitionLength radius="300" tLength="25"/>
+							<TransitionLength radius="250" tLength="30"/>
+							<TransitionLength radius="200" tLength="37"/>
+							<TransitionLength radius="150" tLength="49"/>
+							<TransitionLength radius="140" tLength="53"/>
+							<TransitionLength radius="130" tLength="57"/>
+							<TransitionLength radius="120" tLength="62"/>
+							<TransitionLength radius="110" tLength="67"/>
+							<TransitionLength radius="100" tLength="74"/>
+							<TransitionLength radius="95" tLength="78"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1200" tLength="25"/>
+							<TransitionLength radius="500" tLength="25"/>
+							<TransitionLength radius="450" tLength="28"/>
+							<TransitionLength radius="400" tLength="31"/>
+							<TransitionLength radius="350" tLength="36"/>
+							<TransitionLength radius="300" tLength="41"/>
+							<TransitionLength radius="250" tLength="50"/>
+							<TransitionLength radius="200" tLength="62"/>
+							<TransitionLength radius="180" tLength="69"/>
+							<TransitionLength radius="160" tLength="78"/>
+							<TransitionLength radius="150" tLength="83"/>
+							<TransitionLength radius="140" tLength="89"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="31"/>
+							<TransitionLength radius="750" tLength="31"/>
+							<TransitionLength radius="700" tLength="33"/>
+							<TransitionLength radius="600" tLength="38"/>
+							<TransitionLength radius="500" tLength="46"/>
+							<TransitionLength radius="450" tLength="51"/>
+							<TransitionLength radius="400" tLength="58"/>
+							<TransitionLength radius="350" tLength="66"/>
+							<TransitionLength radius="300" tLength="77"/>
+							<TransitionLength radius="250" tLength="92"/>
+							<TransitionLength radius="230" tLength="100"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="33"/>
+							<TransitionLength radius="1100" tLength="33"/>
+							<TransitionLength radius="1000" tLength="36"/>
+							<TransitionLength radius="900" tLength="41"/>
+							<TransitionLength radius="800" tLength="46"/>
+							<TransitionLength radius="700" tLength="52"/>
+							<TransitionLength radius="600" tLength="61"/>
+							<TransitionLength radius="500" tLength="73"/>
+							<TransitionLength radius="450" tLength="81"/>
+							<TransitionLength radius="400" tLength="91"/>
+							<TransitionLength radius="350" tLength="104"/>
+							<TransitionLength radius="330" tLength="111"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="35"/>
+							<TransitionLength radius="1500" tLength="35"/>
+							<TransitionLength radius="1200" tLength="44"/>
+							<TransitionLength radius="1000" tLength="53"/>
+							<TransitionLength radius="900" tLength="59"/>
+							<TransitionLength radius="800" tLength="66"/>
+							<TransitionLength radius="700" tLength="76"/>
+							<TransitionLength radius="600" tLength="89"/>
+							<TransitionLength radius="550" tLength="97"/>
+							<TransitionLength radius="500" tLength="106"/>
+							<TransitionLength radius="435" tLength="122"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="42"/>
+							<TransitionLength radius="2000" tLength="42"/>
+							<TransitionLength radius="1700" tLength="42"/>
+							<TransitionLength radius="1500" tLength="48"/>
+							<TransitionLength radius="1200" tLength="60"/>
+							<TransitionLength radius="1000" tLength="72"/>
+							<TransitionLength radius="900" tLength="80"/>
+							<TransitionLength radius="800" tLength="90"/>
+							<TransitionLength radius="700" tLength="103"/>
+							<TransitionLength radius="600" tLength="120"/>
+							<TransitionLength radius="540" tLength="133"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="44"/>
+							<TransitionLength radius="2100" tLength="44"/>
+							<TransitionLength radius="2000" tLength="46"/>
+							<TransitionLength radius="1750" tLength="52"/>
+							<TransitionLength radius="1500" tLength="61"/>
+							<TransitionLength radius="1000" tLength="92"/>
+							<TransitionLength radius="900" tLength="102"/>
+							<TransitionLength radius="800" tLength="115"/>
+							<TransitionLength radius="700" tLength="131"/>
+							<TransitionLength radius="650" tLength="141"/>
+							<TransitionLength radius="635" tLength="144"/>
+						</TransitionLengthDesignSpeed></TransitionLengthTable><TransitionLengthTable name="3 Lanes"><TransitionLengthDesignSpeed speed="60"><TransitionLength radius="800" tLength="25"/>
+							<TransitionLength radius="220" tLength="25"/>
+							<TransitionLength radius="200" tLength="28"/>
+							<TransitionLength radius="150" tLength="37"/>
+							<TransitionLength radius="140" tLength="39"/>
+							<TransitionLength radius="120" tLength="46"/>
+							<TransitionLength radius="100" tLength="55"/>
+							<TransitionLength radius="90" tLength="61"/>
+							<TransitionLength radius="80" tLength="69"/>
+							<TransitionLength radius="70" tLength="79"/>
+							<TransitionLength radius="66" tLength="83"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="70"><TransitionLength radius="1100" tLength="30"/>
+							<TransitionLength radius="310" tLength="30"/>
+							<TransitionLength radius="300" tLength="31"/>
+							<TransitionLength radius="200" tLength="46"/>
+							<TransitionLength radius="150" tLength="61"/>
+							<TransitionLength radius="140" tLength="65"/>
+							<TransitionLength radius="130" tLength="70"/>
+							<TransitionLength radius="120" tLength="76"/>
+							<TransitionLength radius="110" tLength="83"/>
+							<TransitionLength radius="100" tLength="92"/>
+							<TransitionLength radius="95" tLength="97"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="80"><TransitionLength radius="1200" tLength="33"/>
+							<TransitionLength radius="465" tLength="33"/>
+							<TransitionLength radius="450" tLength="35"/>
+							<TransitionLength radius="400" tLength="39"/>
+							<TransitionLength radius="350" tLength="44"/>
+							<TransitionLength radius="300" tLength="52"/>
+							<TransitionLength radius="250" tLength="62"/>
+							<TransitionLength radius="200" tLength="78"/>
+							<TransitionLength radius="180" tLength="86"/>
+							<TransitionLength radius="160" tLength="97"/>
+							<TransitionLength radius="150" tLength="104"/>
+							<TransitionLength radius="140" tLength="111"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="90"><TransitionLength radius="1900" tLength="38"/>
+							<TransitionLength radius="750" tLength="38"/>
+							<TransitionLength radius="700" tLength="41"/>
+							<TransitionLength radius="600" tLength="47"/>
+							<TransitionLength radius="500" tLength="57"/>
+							<TransitionLength radius="450" tLength="63"/>
+							<TransitionLength radius="400" tLength="71"/>
+							<TransitionLength radius="350" tLength="81"/>
+							<TransitionLength radius="300" tLength="95"/>
+							<TransitionLength radius="250" tLength="114"/>
+							<TransitionLength radius="230" tLength="125"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="100"><TransitionLength radius="2400" tLength="41"/>
+							<TransitionLength radius="1100" tLength="41"/>
+							<TransitionLength radius="1000" tLength="46"/>
+							<TransitionLength radius="900" tLength="51"/>
+							<TransitionLength radius="800" tLength="57"/>
+							<TransitionLength radius="700" tLength="65"/>
+							<TransitionLength radius="600" tLength="76"/>
+							<TransitionLength radius="500" tLength="91"/>
+							<TransitionLength radius="450" tLength="101"/>
+							<TransitionLength radius="400" tLength="114"/>
+							<TransitionLength radius="350" tLength="130"/>
+							<TransitionLength radius="330" tLength="139"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="110"><TransitionLength radius="3000" tLength="35"/>
+							<TransitionLength radius="1500" tLength="46"/>
+							<TransitionLength radius="1200" tLength="55"/>
+							<TransitionLength radius="1000" tLength="66"/>
+							<TransitionLength radius="900" tLength="74"/>
+							<TransitionLength radius="800" tLength="83"/>
+							<TransitionLength radius="700" tLength="95"/>
+							<TransitionLength radius="600" tLength="110"/>
+							<TransitionLength radius="550" tLength="120"/>
+							<TransitionLength radius="500" tLength="132"/>
+							<TransitionLength radius="435" tLength="153"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="120"><TransitionLength radius="3700" tLength="50"/>
+							<TransitionLength radius="1800" tLength="50"/>
+							<TransitionLength radius="1500" tLength="60"/>
+							<TransitionLength radius="1200" tLength="75"/>
+							<TransitionLength radius="1000" tLength="90"/>
+							<TransitionLength radius="900" tLength="100"/>
+							<TransitionLength radius="800" tLength="112"/>
+							<TransitionLength radius="700" tLength="129"/>
+							<TransitionLength radius="600" tLength="150"/>
+							<TransitionLength radius="540" tLength="167"/>
+						</TransitionLengthDesignSpeed><TransitionLengthDesignSpeed speed="130"><TransitionLength radius="4500" tLength="54"/>
+							<TransitionLength radius="2100" tLength="54"/>
+							<TransitionLength radius="2000" tLength="57"/>
+							<TransitionLength radius="1750" tLength="65"/>
+							<TransitionLength radius="1500" tLength="76"/>
+							<TransitionLength radius="1000" tLength="114"/>
+							<TransitionLength radius="900" tLength="127"/>
+							<TransitionLength radius="800" tLength="143"/>
+							<TransitionLength radius="700" tLength="163"/>
+							<TransitionLength radius="650" tLength="176"/>
+							<TransitionLength radius="635" tLength="181"/>
+						</TransitionLengthDesignSpeed>
+						</TransitionLengthTable>
+						</TransitionLengthTables>
+						</SuperelevationTable>
+						</SuperelevationTables>
+						
+						<WideningMethods>
+						
+<!-- Formula Adapted from Fig 4.5 of the State Highway Geometric Manual - Section 4: Horizontal Alignment -->						
+<!-- The {n} parameter was added to allow for multiple lane widening based off AASHTO principles-->	
+	<WideningMethod name="Modified NZ Transit Manual - Figure 4.5">
+        <WideningTypeByFormula>
+          <WideningFormula roundingFactor="0.1" formula="{n}*({r}-sqrt({r}^2-69))+2.5+{c}+{v}/sqrt({r})/19- {tw}" />
+          <WideningConstants>
+            <WideningConstant name="c" value="0.6" />
+          </WideningConstants>
+        </WideningTypeByFormula>
+      </WideningMethod>
+<!-- Formula Adapted from Fig 4.5 of the State Highway Geometric Manual - Section 4: Horizontal Alignment -->						
+<!-- The {n} parameter was added to allow for multiple lane widening based off AASHTO principles-->	
+	  		<!--     {n} - number of lanes on the side to widen       -->
+			<!--     {v} - design speed of the road on curve in kmph  -->
+			<!--     {t} - the transition length from the tables      -->
+			<!--     {w} - nominal lane width or normal lane width    -->
+			<!--           edge of traveled way                       -->
+			<!--     {tw} - total width of the travel the carriageway -->
+			<!--     {l} - length of the spiral (found in alignment)  -->
+			<!--     {r} - radius of the curve                        -->
+			<!--     {c} - lateral clearance factor (user specified)  -->
+			<!--     {z} - Manoeuvrability factor (user specified)    -->
+			<!--     {wl} - Wheelbase length                          -->
+			<!--     {A} - Front overhang of the vehicle              -->
+			<!--     {rF} - rounding factor for width from formula    -->
+			<!--  =================================================== -->
+			<!--  Defines the following widening parameters           -->
+			<!--     {dW} - Increased width of the roadway lane       -->
+			<!--           (either left/right) around curves          -->
+			<!--     {tl} -Optionally, transition length for widening -->
+			<!--               if different from SE runoff            -->
+			<!--  =================================================== -->
+
+
+						</WideningMethods>
+						
+						</Alignments>
+						<Profiles/>
+						</Civil3DRoadwayDesignStandards>
