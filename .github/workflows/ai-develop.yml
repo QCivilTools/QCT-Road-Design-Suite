@@ -1,0 +1,83 @@
+name: AI-Assisted Feature Development
+
+on:
+  issues:
+    types: [labeled]
+  workflow_dispatch:
+    inputs:
+      feature:
+        description: 'Feature to implement'
+        required: true
+        type: string
+
+jobs:
+  generate_code:
+    name: Generate Code with AI
+    runs-on: ubuntu-latest
+    if: contains(github.event.issue.labels.*.name, 'ai-develop') || github.event_name == 'workflow_dispatch'
+    
+    steps:
+      - uses: actions/checkout@v3
+      
+      - name: Setup Python
+        uses: actions/setup-python@v4
+        with:
+          python-version: '3.9'
+          
+      - name: Install Dependencies
+        run: pip install openai
+        
+      - name: Get Request
+        id: request
+        run: |
+          if [ "${{ github.event_name }}" == "workflow_dispatch" ]; then
+            echo "REQUEST=${{ github.event.inputs.feature }}" >> $GITHUB_OUTPUT
+          else
+            echo "REQUEST=${{ github.event.issue.title }}" >> $GITHUB_OUTPUT
+          fi
+          
+      - name: AI Code Generation
+        id: ai
+        env:
+          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
+        run: |
+          python3 -c "
+          import os, json, openai
+          openai.api_key = os.environ['OPENAI_API_KEY']
+          request = os.environ.get('REQUEST', '')
+          
+          response = openai.ChatCompletion.create(
+            model='gpt-4',
+            messages=[
+              {'role': 'system', 'content': 'You are a QGIS plugin expert. Generate complete working Python code.'},
+              {'role': 'user', 'content': f'Create QGIS plugin code for: {request}\n\nUse PyQt5 and QGIS 3.x API.'}
+            ]
+          )
+          
+          code = response.choices[0].message.content
+          with open('ai_generated_code.txt', 'w') as f:
+            f.write(code)
+          print('OK')
+          "
+          
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v5
+        with:
+          token: ${{ secrets.GITHUB_TOKEN }}
+          title: '🤖 AI: ${{ github.event.issue.title || github.event.inputs.feature }}'
+          body: |
+            ## AI-Generated Implementation
+            
+            This PR implements the requested feature.
+            
+            ### Review Checklist
+            - [ ] Test in QGIS
+            - [ ] Review code quality
+            - [ ] Check API compatibility
+            
+            ### Files Changed
+            - `ai_generated_code.txt` - AI generated code
+          commit-message: 'AI: ${{ github.event.issue.title || github.event.inputs.feature }}'
+          branch: ai-feature-${{ github.event.issue.number || 'manual' }}
+          base: main
+          labels: 'ai-generated, needs-review'
