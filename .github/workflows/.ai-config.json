@@ -1,0 +1,13 @@
+{
+  "plugin": {
+    "name": "QCT Road Design Suite",
+    "type": "qgis-plugin",
+    "qgis_min_version": "3.16",
+    "framework": "pyqt5"
+  },
+  "ai_settings": {
+    "model": "gpt-4",
+    "auto_pr": true,
+    "require_review": true
+  }
+}
