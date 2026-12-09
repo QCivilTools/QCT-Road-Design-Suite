@@ -1,0 +1,89 @@
+kind,table,speed,value
+radius,AASHTO 2004 Metric eMax 10%,20,7.0
+radius,AASHTO 2004 Metric eMax 10%,30,19.0
+radius,AASHTO 2004 Metric eMax 10%,40,38.0
+radius,AASHTO 2004 Metric eMax 10%,50,68.0
+radius,AASHTO 2004 Metric eMax 10%,60,105.0
+radius,AASHTO 2004 Metric eMax 10%,70,154.0
+radius,AASHTO 2004 Metric eMax 10%,80,210.0
+radius,AASHTO 2004 Metric eMax 10%,90,277.0
+radius,AASHTO 2004 Metric eMax 10%,100,358.0
+radius,AASHTO 2004 Metric eMax 10%,110,454.0
+radius,AASHTO 2004 Metric eMax 10%,120,597.0
+radius,AASHTO 2004 Metric eMax 12%,20,7.0
+radius,AASHTO 2004 Metric eMax 12%,30,18.0
+radius,AASHTO 2004 Metric eMax 12%,40,36.0
+radius,AASHTO 2004 Metric eMax 12%,50,64.0
+radius,AASHTO 2004 Metric eMax 12%,60,98.0
+radius,AASHTO 2004 Metric eMax 12%,70,143.0
+radius,AASHTO 2004 Metric eMax 12%,80,194.0
+radius,AASHTO 2004 Metric eMax 12%,90,255.0
+radius,AASHTO 2004 Metric eMax 12%,100,328.0
+radius,AASHTO 2004 Metric eMax 12%,110,414.0
+radius,AASHTO 2004 Metric eMax 12%,120,540.0
+radius,AASHTO 2004 Metric eMax 4%,20,8.0
+radius,AASHTO 2004 Metric eMax 4%,30,22.0
+radius,AASHTO 2004 Metric eMax 4%,40,47.0
+radius,AASHTO 2004 Metric eMax 4%,50,86.0
+radius,AASHTO 2004 Metric eMax 4%,60,135.0
+radius,AASHTO 2004 Metric eMax 4%,70,203.0
+radius,AASHTO 2004 Metric eMax 4%,80,280.0
+radius,AASHTO 2004 Metric eMax 4%,90,375.0
+radius,AASHTO 2004 Metric eMax 4%,100,492.0
+radius,AASHTO 2004 Metric eMax 6%,20,8.0
+radius,AASHTO 2004 Metric eMax 6%,30,21.0
+radius,AASHTO 2004 Metric eMax 6%,40,43.0
+radius,AASHTO 2004 Metric eMax 6%,50,79.0
+radius,AASHTO 2004 Metric eMax 6%,60,123.0
+radius,AASHTO 2004 Metric eMax 6%,70,184.0
+radius,AASHTO 2004 Metric eMax 6%,80,252.0
+radius,AASHTO 2004 Metric eMax 6%,90,336.0
+radius,AASHTO 2004 Metric eMax 6%,100,437.0
+radius,AASHTO 2004 Metric eMax 6%,110,560.0
+radius,AASHTO 2004 Metric eMax 6%,120,756.0
+radius,AASHTO 2004 Metric eMax 8%,20,7.0
+radius,AASHTO 2004 Metric eMax 8%,30,20.0
+radius,AASHTO 2004 Metric eMax 8%,40,41.0
+radius,AASHTO 2004 Metric eMax 8%,50,73.0
+radius,AASHTO 2004 Metric eMax 8%,60,113.0
+radius,AASHTO 2004 Metric eMax 8%,70,168.0
+radius,AASHTO 2004 Metric eMax 8%,80,229.0
+radius,AASHTO 2004 Metric eMax 8%,90,304.0
+radius,AASHTO 2004 Metric eMax 8%,100,394.0
+radius,AASHTO 2004 Metric eMax 8%,110,501.0
+radius,AASHTO 2004 Metric eMax 8%,120,667.0
+k_ssd,,20,1.0
+k_ssd,,30,2.0
+k_ssd,,40,4.0
+k_ssd,,50,7.0
+k_ssd,,60,11.0
+k_ssd,,70,17.0
+k_ssd,,80,26.0
+k_ssd,,90,39.0
+k_ssd,,100,52.0
+k_ssd,,110,74.0
+k_ssd,,120,95.0
+k_ssd,,130,124.0
+k_psd,,30,46.0
+k_psd,,40,84.0
+k_psd,,50,138.0
+k_psd,,60,195.0
+k_psd,,70,272.0
+k_psd,,80,338.0
+k_psd,,90,438.0
+k_psd,,100,520.0
+k_psd,,110,617.0
+k_psd,,120,695.0
+k_psd,,130,769.0
+k_hsd,,20,3.0
+k_hsd,,30,6.0
+k_hsd,,40,9.0
+k_hsd,,50,13.0
+k_hsd,,60,18.0
+k_hsd,,70,23.0
+k_hsd,,80,30.0
+k_hsd,,90,38.0
+k_hsd,,100,45.0
+k_hsd,,110,55.0
+k_hsd,,120,63.0
+k_hsd,,130,73.0

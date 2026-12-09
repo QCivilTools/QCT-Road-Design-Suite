@@ -1,0 +1,89 @@
+kind,table,speed,value
+radius,AASHTO 2001 eMax 10%,20,10.0
+radius,AASHTO 2001 eMax 10%,30,25.0
+radius,AASHTO 2001 eMax 10%,40,45.0
+radius,AASHTO 2001 eMax 10%,50,75.0
+radius,AASHTO 2001 eMax 10%,60,115.0
+radius,AASHTO 2001 eMax 10%,70,160.0
+radius,AASHTO 2001 eMax 10%,80,210.0
+radius,AASHTO 2001 eMax 10%,90,275.0
+radius,AASHTO 2001 eMax 10%,100,360.0
+radius,AASHTO 2001 eMax 10%,110,455.0
+radius,AASHTO 2001 eMax 10%,120,595.0
+radius,AASHTO 2001 eMax 12%,20,10.0
+radius,AASHTO 2001 eMax 12%,30,25.0
+radius,AASHTO 2001 eMax 12%,40,45.0
+radius,AASHTO 2001 eMax 12%,50,70.0
+radius,AASHTO 2001 eMax 12%,60,105.0
+radius,AASHTO 2001 eMax 12%,70,150.0
+radius,AASHTO 2001 eMax 12%,80,195.0
+radius,AASHTO 2001 eMax 12%,90,255.0
+radius,AASHTO 2001 eMax 12%,100,330.0
+radius,AASHTO 2001 eMax 12%,110,415.0
+radius,AASHTO 2001 eMax 12%,120,540.0
+radius,AASHTO 2001 eMax 4% (Urban Roads),20,15.0
+radius,AASHTO 2001 eMax 4% (Urban Roads),30,35.0
+radius,AASHTO 2001 eMax 4% (Urban Roads),40,60.0
+radius,AASHTO 2001 eMax 4% (Urban Roads),50,100.0
+radius,AASHTO 2001 eMax 4% (Urban Roads),60,150.0
+radius,AASHTO 2001 eMax 4% (Urban Roads),70,215.0
+radius,AASHTO 2001 eMax 4% (Urban Roads),80,280.0
+radius,AASHTO 2001 eMax 4% (Urban Roads),90,375.0
+radius,AASHTO 2001 eMax 4% (Urban Roads),100,490.0
+radius,AASHTO 2001 eMax 6%,20,15.0
+radius,AASHTO 2001 eMax 6%,30,30.0
+radius,AASHTO 2001 eMax 6%,40,55.0
+radius,AASHTO 2001 eMax 6%,50,90.0
+radius,AASHTO 2001 eMax 6%,60,135.0
+radius,AASHTO 2001 eMax 6%,70,195.0
+radius,AASHTO 2001 eMax 6%,80,250.0
+radius,AASHTO 2001 eMax 6%,90,335.0
+radius,AASHTO 2001 eMax 6%,100,435.0
+radius,AASHTO 2001 eMax 6%,110,560.0
+radius,AASHTO 2001 eMax 6%,120,755.0
+radius,AASHTO 2001 eMax 8%,20,10.0
+radius,AASHTO 2001 eMax 8%,30,30.0
+radius,AASHTO 2001 eMax 8%,40,50.0
+radius,AASHTO 2001 eMax 8%,50,80.0
+radius,AASHTO 2001 eMax 8%,60,125.0
+radius,AASHTO 2001 eMax 8%,70,175.0
+radius,AASHTO 2001 eMax 8%,80,230.0
+radius,AASHTO 2001 eMax 8%,90,305.0
+radius,AASHTO 2001 eMax 8%,100,395.0
+radius,AASHTO 2001 eMax 8%,110,500.0
+radius,AASHTO 2001 eMax 8%,120,665.0
+k_ssd,,20,1.0
+k_ssd,,30,2.0
+k_ssd,,40,4.0
+k_ssd,,50,7.0
+k_ssd,,60,11.0
+k_ssd,,70,17.0
+k_ssd,,80,26.0
+k_ssd,,90,39.0
+k_ssd,,100,52.0
+k_ssd,,110,74.0
+k_ssd,,120,95.0
+k_ssd,,130,124.0
+k_psd,,30,46.0
+k_psd,,40,84.0
+k_psd,,50,138.0
+k_psd,,60,195.0
+k_psd,,70,272.0
+k_psd,,80,338.0
+k_psd,,90,438.0
+k_psd,,100,520.0
+k_psd,,110,617.0
+k_psd,,120,695.0
+k_psd,,130,769.0
+k_hsd,,20,3.0
+k_hsd,,30,6.0
+k_hsd,,40,9.0
+k_hsd,,50,13.0
+k_hsd,,60,18.0
+k_hsd,,70,23.0
+k_hsd,,80,30.0
+k_hsd,,90,38.0
+k_hsd,,100,45.0
+k_hsd,,110,55.0
+k_hsd,,120,63.0
+k_hsd,,130,73.0

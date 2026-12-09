@@ -1,0 +1,81 @@
+kind,table,speed,value
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=10%,40,28.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=10%,50,44.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=10%,60,66.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=10%,70,94.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=10%,80,140.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,40,31.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,50,48.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,60,73.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,70,104.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,80,157.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,90,245.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,100,358.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,110,529.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,120,667.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=6%,130,783.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=7%,40,30.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=7%,50,47.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=7%,60,71.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=7%,70,102.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=7%,80,153.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=7%,90,236.0
+radius,AUSTROADS 2010 Rural Roads Absolute Min. e=7%,100,342.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=10%,40,31.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=10%,50,49.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=10%,60,83.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=10%,70,133.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=10%,80,194.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,40,35.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,50,55.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,60,94.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,70,154.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,80,229.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,90,336.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,100,437.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,110,529.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,120,667.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=6%,130,783.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=7%,40,34.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=7%,50,53.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=7%,60,91.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=7%,70,148.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=7%,80,219.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=7%,90,319.0
+radius,AUSTROADS 2010 Rural Roads Desirable Min. e=7%,100,414.0
+radius,AUSTROADS 2010 Urban Roads Absolute Min. e=5%,40,31.0
+radius,AUSTROADS 2010 Urban Roads Absolute Min. e=5%,50,49.0
+radius,AUSTROADS 2010 Urban Roads Absolute Min. e=5%,60,75.0
+radius,AUSTROADS 2010 Urban Roads Absolute Min. e=5%,70,107.0
+radius,AUSTROADS 2010 Urban Roads Absolute Min. e=5%,80,163.0
+radius,AUSTROADS 2010 Urban Roads Absolute Min. e=5%,90,255.0
+radius,AUSTROADS 2010 Urban Roads Desirable Min. e=5%,40,36.0
+radius,AUSTROADS 2010 Urban Roads Desirable Min. e=5%,50,56.0
+radius,AUSTROADS 2010 Urban Roads Desirable Min. e=5%,60,98.0
+radius,AUSTROADS 2010 Urban Roads Desirable Min. e=5%,70,161.0
+radius,AUSTROADS 2010 Urban Roads Desirable Min. e=5%,80,240.0
+radius,AUSTROADS 2010 Urban Roads Desirable Min. e=5%,90,354.0
+k_ssd,,40,4.0
+k_ssd,,50,7.0
+k_ssd,,60,12.0
+k_ssd,,70,20.0
+k_ssd,,80,30.0
+k_ssd,,90,43.0
+k_ssd,,100,61.0
+k_ssd,,110,84.0
+k_ssd,,120,113.0
+k_ssd,,130,148.0
+k_psd,,70,154.0
+k_psd,,80,194.0
+k_psd,,90,234.0
+k_psd,,100,342.0
+k_hsd,,40,6.0
+k_hsd,,50,10.0
+k_hsd,,60,14.0
+k_hsd,,70,18.0
+k_hsd,,80,25.0
+k_hsd,,90,31.0
+k_hsd,,100,39.0
+k_hsd,,110,47.0
+k_hsd,,120,55.0
+k_hsd,,130,65.0
