@@ -19,7 +19,7 @@ Part of the [QCivilTools](https://github.com/QCivilTools) QGIS plugin suite.
 - Versioning: `A.B.0` is an approved release, `A.B.C` with C above 0 is a
   test build.
 
-## Setting tab
+## Project tab
 - Existing surface: pick a DEM/DSM raster layer.
 - Road alignment: an existing line layer, an existing corridor polygon
   (centerline extracted via raster skeletonisation), or draw a rough
@@ -160,5 +160,14 @@ flash briefly in the QGIS message bar), with buttons to clear it or save
 it to a text file - useful for after-the-fact debugging or for attaching
 to a bug report.
 
+## About tab
+A short introduction to the QCivilTools suite and an up-to-date list of
+QCT tools, with the installed and latest version of each. From here you
+can install or update other QCT tools straight from their QCivilTools
+pages on GitHub. It always asks first, downloads over HTTPS from GitHub
+only, checks the download and keeps the replaced copy as a backup.
+Released versions only, unless you tick **Include test versions**. It
+never installs Python packages.
+
 ## License
-GPLv2-or-later - see LICENSE.
+GPL-3.0-or-later - see LICENSE.
